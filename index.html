@@ -271,6 +271,13 @@
 @media(max-width:480px){#profile .timeline .timeline-item:nth-child(n){grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){#profile,#profile[data-path]{transition:none}}
 
+/* Keep long project names and data labels legible in both languages. */
+.project-slide h3,.project-dialog #detail-title{text-wrap:balance;hyphens:auto}
+.project-slide .practical-note{font-size:.91rem;color:#224657;font-weight:550}
+.project-slide .project-copy{justify-content:center}
+.project-slide .project-meta{flex-wrap:wrap}
+.project-dialog #detail-title{overflow-wrap:anywhere}
+@media(max-width:760px){.project-slide .project-visual{padding:10px}.project-slide .project-visual svg{padding:5px}.project-dialog #detail-title{font-size:clamp(1.7rem,7vw,2.2rem)}}
 </style>
 </head>
 <body>
@@ -302,63 +309,128 @@
     </div>
 
     <section class="section projects-section" id="work"><div class="container">
-      <header class="section-head" data-reveal><h2 data-i18n="projectsTitle">Projekte neben dem Lebenslauf.</h2><p class="section-intro" data-i18n="projectsCopy">Eine kompakte Auswahl an Repositories und praktischen Arbeiten, die meine Erfahrung ergänzen. Im Mittelpunkt stehen das Problem, meine Umsetzung und der konkrete Nutzen.</p></header>
+      <header class="section-head" data-reveal><h2 data-i18n="projectsTitle">Ausgewählte Projekte.</h2><p class="section-intro" data-i18n="projectsCopy">Wie unterscheiden sich Knieverletzungen je nach Alter? Wie viel Strom braucht Basel in der nächsten Viertelstunde? Hier zeige ich, wie ich solche Fragen mit Daten untersuche.</p></header>
       <div class="carousel-shell" data-reveal>
         <div class="carousel-track" id="projectCarousel" aria-label="Selected projects" tabindex="0">
           <article class="project-slide" data-project-slide>
-            <div class="project-copy"><div class="project-meta"><span class="chip" data-i18n="p1Chip1">Machine Learning</span><span class="chip" data-i18n="teamProject">Gruppenprojekt</span></div><h3 data-i18n="p1Title">Energieprognose.</h3><p data-i18n="p1Copy">Ich half beim Aufbau eines Systems, das Strom-, Wetter- und Kalenderdaten nutzt, um den zukünftigen Energiebedarf vorherzusagen.</p><div class="practical-note" data-i18n="p1Note">Hilfreich für die Planung der Energieversorgung und das Erkennen ungewöhnlicher Verbrauchsmuster.</div><a class="project-link" href="https://github.com/Haris-1-1/Energy-Forecasting-Anomaly-Detection-Basel" target="_blank" rel="noopener" data-i18n="openRepo">Repository öffnen ↗</a></div>
+            <div class="project-copy">
+              <div class="project-meta"><span class="chip" data-i18n="p11Chip1">Gesundheitsdaten</span><span class="chip" data-i18n="individualWork">Eigenes Projekt</span></div>
+              <h3 data-i18n="p11Title">63’134 Verletzungsfälle auf einer Körperkarte</h3>
+              <p data-i18n="p11Copy">Ich entwickelte den Injury Body Explorer und bereitete dafür 65’499 Fälle aus US-Notaufnahmen auf. Ein Klick auf eine Körperregion zeigt Diagnosen und Altersverteilung.</p>
+              <div class="practical-note" data-i18n="p11Note">Bei 1’366 von 3’616 Knieverletzungen lautete die Diagnose Verstauchung oder Zerrung. Das sind knapp 38 %.</div>
+            </div>
+            <div class="project-visual"><svg viewBox="0 0 520 340" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif"><g><ellipse cx="96" cy="43" rx="18.5" ry="23" fill="#9bb2c8"/><path d="M96 58 L87 58 Q87 68 79 71 L61 77 Q50 82 49 98 L44 133 Q39 145 35 166 L31 179 Q25 185 25 198 L30 205 L36 198 L39 189 L41 193 L44 190 L42 179 Q48 160 56 143 L66 111 L72 145 Q63 166 66 194 L72 237 Q67 251 74 276 L76 301 L64 310 Q63 316 70 316 L89 316 Q94 314 90 301 L90 276 L88 237 L96 184Z" fill="#8199b1"/><g transform="translate(192 0) scale(-1 1)"><path d="M96 58 L87 58 Q87 68 79 71 L61 77 Q50 82 49 98 L44 133 Q39 145 35 166 L31 179 Q25 185 25 198 L30 205 L36 198 L39 189 L41 193 L44 190 L42 179 Q48 160 56 143 L66 111 L72 145 Q63 166 66 194 L72 237 Q67 251 74 276 L76 301 L64 310 Q63 316 70 316 L89 316 Q94 314 90 301 L90 276 L88 237 L96 184Z" fill="#8199b1"/></g><path d="M75 154Q96 161 117 154M66 109L73 93M126 109L119 93M72 237H88M104 237H120" fill="none" stroke="#50647c" stroke-width="2"/><circle cx="96" cy="39" r="4.5" fill="#d3e6f9"/><circle cx="58" cy="92" r="4.5" fill="#d3e6f9"/><circle cx="141" cy="139" r="4.5" fill="#d3e6f9"/><circle cx="96" cy="117" r="4.5" fill="#d3e6f9"/><circle cx="77" cy="168" r="4.5" fill="#d3e6f9"/><circle cx="80" cy="237" r="4.5" fill="#d3e6f9"/><circle cx="112" cy="291" r="4.5" fill="#d3e6f9"/><path d="M112 237H152L175 214V61H196" stroke="#80e6cc" stroke-width="2.2" fill="none"/><circle cx="112" cy="237" r="19" fill="#7df4d440" stroke="#7df4d4"/><circle cx="112" cy="237" r="8" fill="#7df4d4"/></g><text x="207" y="38" font-size="17" fill="#86e3cc" font-weight="700" text-anchor="start" data-english="KNEE  /  NEISS 2014">KNIE  /  NEISS 2014</text><text x="207" y="88" font-size="43" fill="#fff" font-weight="680" text-anchor="start" data-english="3,616">3’616</text><text x="342" y="86" font-size="20" fill="#dce6f2" font-weight="500" text-anchor="start" data-english="cases">Fälle</text><text x="207" y="137" font-size="17" fill="#dce6f2" font-weight="500" text-anchor="start" data-english="Sprain / strain">Verstauchung / Zerrung</text><text x="498" y="137" font-size="18" fill="#fff" font-weight="650" text-anchor="end" data-english="1,366">1’366</text><rect x="207" y="150" width="291" height="13" rx="5" fill="#384757"/><rect x="207" y="150" width="265" height="13" rx="5" fill="#7de3c7"/><text x="207" y="207" font-size="17" fill="#dce6f2" font-weight="500" text-anchor="start" data-english="Contusion / abrasion">Prellung / Schürfung</text><text x="498" y="207" font-size="18" fill="#fff" font-weight="650" text-anchor="end" data-english="920">920</text><rect x="207" y="220" width="291" height="13" rx="5" fill="#384757"/><rect x="207" y="220" width="178" height="13" rx="5" fill="#9bbaff"/><text x="207" y="277" font-size="17" fill="#dce6f2" font-weight="500" text-anchor="start" data-english="Other diagnoses">Übrige Diagnosen</text><text x="498" y="277" font-size="18" fill="#fff" font-weight="650" text-anchor="end" data-english="1,330">1’330</text><rect x="207" y="290" width="291" height="13" rx="5" fill="#384757"/><rect x="207" y="290" width="258" height="13" rx="5" fill="#778ea9"/></svg></div>
+          </article>
+          <article class="project-slide" data-project-slide>
+            <div class="project-copy">
+              <div class="project-meta"><span class="chip" data-i18n="p1Chip1">Machine Learning</span><span class="chip" data-i18n="teamProject">Teamprojekt</span></div>
+              <h3 data-i18n="p1Title">Wie viel Strom braucht Basel in 15 Minuten?</h3>
+              <p data-i18n="p1Copy">Unser Team entwickelte ein Prognosemodell für Basel-Stadt. Wir kombinierten 481’959 Verbrauchsmessungen mit Wetter- und Kalenderdaten.</p>
+              <div class="practical-note" data-i18n="p1Note">Die Prognose für die nächste Viertelstunde wich im Test durchschnittlich um 1,19 % vom tatsächlichen Verbrauch ab.</div><a class="project-link" href="https://github.com/Haris-1-1/Energy-Forecasting-Anomaly-Detection-Basel" target="_blank" rel="noopener" data-i18n="openRepo">Repository öffnen ↗</a>
+            </div>
             <div class="project-visual"><svg viewBox="0 0 520 340" role="img" aria-label="Energy forecasting line chart"><defs><linearGradient id="energyArea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#78a9ff" stop-opacity=".34"/><stop offset="1" stop-color="#78a9ff" stop-opacity="0"/></linearGradient></defs><g stroke="#343439" stroke-width="1"><path d="M45 54H485M45 108H485M45 162H485M45 216H485M45 270H485"/><path d="M105 38V284M185 38V284M265 38V284M345 38V284M425 38V284"/></g><path d="M45 258C78 243 91 214 121 224S169 248 198 194S245 124 279 148S327 219 356 173S398 85 431 112S462 142 485 71V284H45Z" fill="url(#energyArea)"/><path d="M45 258C78 243 91 214 121 224S169 248 198 194S245 124 279 148S327 219 356 173S398 85 431 112S462 142 485 71" fill="none" stroke="#78a9ff" stroke-width="5" stroke-linecap="round"/><circle cx="431" cy="112" r="7" fill="#ff9f7a"/><circle cx="431" cy="112" r="14" fill="none" stroke="#ff9f7a" stroke-opacity=".35"/><g fill="#d8d8dc" font-family="-apple-system,Segoe UI,sans-serif"><text x="45" y="318" font-size="18" font-weight="700">Historical data</text><text x="220" y="318" font-size="18" font-weight="700">Forecast</text><text x="365" y="318" font-size="18" font-weight="700">Anomaly</text></g></svg></div>
           </article>
           <article class="project-slide" data-project-slide>
-            <div class="project-copy"><div class="project-meta"><span class="chip" data-i18n="p2Chip1">Entscheidungssysteme</span><span class="chip" data-i18n="teamProject">Gruppenprojekt</span></div><h3 data-i18n="p2Title">Trading-Entscheidungsagent.</h3><p data-i18n="p2Copy">Ich arbeitete an einem automatisierten Agenten, der aus historischen Marktdaten lernt und unter realistischen Bedingungen Handelsentscheidungen trifft.</p><div class="practical-note" data-i18n="p2Note">Das Projekt berücksichtigt Kosten, Preisveränderungen und die Risiken unsicherer Entscheidungen.</div><a class="project-link" href="https://github.com/Haris-1-1/Reinforcement-Learning-Trading-Bot-RLTrader-" target="_blank" rel="noopener" data-i18n="openRepo">Repository öffnen ↗</a></div>
-            <div class="project-visual"><svg viewBox="0 0 520 340" role="img" aria-label="Trading decision process"><g stroke="#343439" stroke-width="1"><path d="M42 68H478M42 130H478M42 192H478M42 254H478"/></g><g stroke-linecap="round"><g stroke="#8e8e95" stroke-width="4"><path d="M72 205V119"/><path d="M132 247V153"/><path d="M192 206V101"/><path d="M252 177V82"/><path d="M312 208V127"/><path d="M372 153V70"/><path d="M432 126V54"/></g><g><rect x="61" y="145" width="22" height="42" rx="4" fill="#78a9ff"/><rect x="121" y="183" width="22" height="43" rx="4" fill="#ff9f7a"/><rect x="181" y="124" width="22" height="57" rx="4" fill="#78a9ff"/><rect x="241" y="104" width="22" height="48" rx="4" fill="#78a9ff"/><rect x="301" y="145" width="22" height="42" rx="4" fill="#ff9f7a"/><rect x="361" y="91" width="22" height="43" rx="4" fill="#78a9ff"/><rect x="421" y="70" width="22" height="38" rx="4" fill="#78a9ff"/></g><path d="M70 238C126 214 153 224 195 172S265 151 313 161S386 99 444 78" fill="none" stroke="#d8d8dc" stroke-width="4" stroke-dasharray="8 9"/></g><g font-family="-apple-system,Segoe UI,sans-serif"><rect x="75" y="282" width="105" height="38" rx="19" fill="#2d2d31" stroke="#44444a"/><text x="127" y="306" text-anchor="middle" fill="#c8c8cd" font-size="15">STATE</text><path d="M184 301H229" stroke="#67676e" stroke-width="2"/><path d="M222 294L230 301L222 308" fill="none" stroke="#67676e" stroke-width="2"/><rect x="235" y="282" width="105" height="38" rx="19" fill="#2d2d31" stroke="#44444a"/><text x="287" y="306" text-anchor="middle" fill="#c8c8cd" font-size="15">ACTION</text><path d="M344 301H389" stroke="#67676e" stroke-width="2"/><path d="M382 294L390 301L382 308" fill="none" stroke="#67676e" stroke-width="2"/><rect x="395" y="282" width="78" height="38" rx="19" fill="#2d2d31" stroke="#44444a"/><text x="434" y="306" text-anchor="middle" fill="#c8c8cd" font-size="15">REWARD</text></g></svg></div>
+            <div class="project-copy">
+              <div class="project-meta"><span class="chip" data-i18n="p7Chip1">Mobilitätsdaten</span><span class="chip" data-i18n="teamProject">Teamprojekt</span></div>
+              <h3 data-i18n="p7Title">Wo sind Hybridautos häufiger?</h3>
+              <p data-i18n="p7Copy">Ich prüfte drei Schweizer Datensätze und erstellte erste Grafiken. Im Team verglichen wir die Fahrzeugbestände von 160 Gemeinden im Kanton Zürich über 15 Jahre.</p>
+              <div class="practical-note" data-i18n="p7Note">In den 40 am dichtesten besiedelten Gemeinden lag der Hybridanteil 2024 im Median bei 10,9 %, in den 40 am dünnsten besiedelten bei 7,2 %.</div><a class="project-link" href="https://github.com/Y-Akinci/vehicle-types-density-ch" target="_blank" rel="noopener" data-i18n="openRepo">Repository öffnen ↗</a>
+            </div>
+            <div class="project-visual"><svg viewBox="0 0 520 340" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif"><text x="24" y="37" font-size="21" fill="#f3f7fc" font-weight="660" text-anchor="start" data-english="Hybrid share by population density">Hybridanteil nach Einwohnerdichte</text><text x="24" y="65" font-size="16" fill="#afc0d5" font-weight="500" text-anchor="start" data-english="Median per 40 municipalities  ·  Zurich 2024">Median je 40 Gemeinden  ·  Zürich 2024</text><path d="M24 278H496" stroke="#899db0"/><rect x="50" y="180" width="66" height="98" rx="5" fill="#99b6fa"/><text x="83" y="168" font-size="21" fill="#f5f7fc" font-weight="650" text-anchor="middle" data-english="7.2%">7,2 %</text><text x="83" y="309" font-size="17" fill="#d3e1ed" font-weight="500" text-anchor="middle" data-english="Low">Niedrig</text><rect x="168" y="159" width="66" height="119" rx="5" fill="#92cde7"/><text x="201" y="147" font-size="21" fill="#f5f7fc" font-weight="650" text-anchor="middle" data-english="8.7%">8,7 %</text><text x="201" y="309" font-size="17" fill="#d3e1ed" font-weight="500" text-anchor="middle" data-english="Lower mid">Eher niedrig</text><rect x="286" y="147" width="66" height="131" rx="5" fill="#74dec4"/><text x="319" y="135" font-size="21" fill="#f5f7fc" font-weight="650" text-anchor="middle" data-english="9.6%">9,6 %</text><text x="319" y="309" font-size="17" fill="#d3e1ed" font-weight="500" text-anchor="middle" data-english="Upper mid">Eher hoch</text><rect x="404" y="129" width="66" height="149" rx="5" fill="#fcc39c"/><text x="437" y="117" font-size="21" fill="#f5f7fc" font-weight="650" text-anchor="middle" data-english="10.9%">10,9 %</text><text x="437" y="309" font-size="17" fill="#d3e1ed" font-weight="500" text-anchor="middle" data-english="High">Hoch</text></svg></div>
           </article>
           <article class="project-slide" data-project-slide>
-            <div class="project-copy"><div class="project-meta"><span class="chip" data-i18n="p3Chip1">KI-Assistent</span><span class="chip" data-i18n="teamProject">Gruppenprojekt</span></div><h3 data-i18n="p3Title">Kundenservice-Chatbot.</h3><p data-i18n="p3Copy">Ich half bei der Entwicklung eines Assistenten, der Produktfragen beantwortet, passende Modelle empfiehlt sowie Buchungen und Übergaben unterstützt.</p><div class="practical-note" data-i18n="p3Note">Er begleitet Kundinnen und Kunden von der ersten Frage bis zum nächsten sinnvollen Schritt.</div><a class="project-link" href="https://github.com/Haris-1-1/Tesla-Customer-Chatbot" target="_blank" rel="noopener" data-i18n="openRepo">Repository öffnen ↗</a></div>
+            <div class="project-copy">
+              <div class="project-meta"><span class="chip" data-i18n="p3Chip1">KI im Kundenservice</span><span class="chip" data-i18n="teamProject">Teamprojekt</span></div>
+              <h3 data-i18n="p3Title">Vom ersten Chat zur Probefahrt</h3>
+              <p data-i18n="p3Copy">Im Team entwickelte ich einen Chatbot für die Fahrzeugberatung. Er fragt nach den Bedürfnissen der Kundschaft, empfiehlt ein Modell und bietet direkt einen Termin an.</p>
+              <div class="practical-note" data-i18n="p3Note">Sechs Dialogabläufe verbinden Beratung, Buchung und die Übergabe an einen Menschen.</div><a class="project-link" href="https://github.com/Haris-1-1/Tesla-Customer-Chatbot" target="_blank" rel="noopener" data-i18n="openRepo">Repository öffnen ↗</a>
+            </div>
             <div class="project-visual"><svg viewBox="0 0 520 340" role="img" aria-label="Chatbot workflow"><defs><marker id="chatArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#686870"/></marker></defs><g font-family="-apple-system,Segoe UI,sans-serif"><rect x="42" y="54" width="150" height="76" rx="22" fill="#2c2c30" stroke="#44444a"/><circle cx="72" cy="84" r="12" fill="#78a9ff"/><path d="M96 78H164M96 98H142" stroke="#a7a7ad" stroke-width="7" stroke-linecap="round"/><text x="117" y="153" text-anchor="middle" fill="#8e8e95" font-size="15">CUSTOMER QUESTION</text><path d="M198 91H247" stroke="#686870" stroke-width="3" marker-end="url(#chatArrow)"/><rect x="255" y="39" width="104" height="106" rx="26" fill="#78a9ff"/><circle cx="307" cy="79" r="22" fill="#202023"/><path d="M294 80H320M300 91H314" stroke="#78a9ff" stroke-width="4" stroke-linecap="round"/><text x="307" y="170" text-anchor="middle" fill="#8e8e95" font-size="15">RAG + FLOW</text><path d="M365 91H414" stroke="#686870" stroke-width="3" marker-end="url(#chatArrow)"/><rect x="422" y="54" width="58" height="76" rx="22" fill="#2c2c30" stroke="#44444a"/><path d="M439 77H463M439 92H463M439 107H455" stroke="#d0d0d5" stroke-width="5" stroke-linecap="round"/><text x="451" y="153" text-anchor="middle" fill="#8e8e95" font-size="15">ANSWER</text><rect x="89" y="232" width="342" height="67" rx="25" fill="#202023" stroke="#3e3e43"/><g fill="#b8b8be" font-size="15"><text x="126" y="272">Advice</text><text x="238" y="272">Booking</text><text x="354" y="272">Handover</text></g><g fill="#78a9ff"><circle cx="112" cy="267" r="5"/><circle cx="224" cy="267" r="5"/><circle cx="340" cy="267" r="5"/></g></g></svg></div>
           </article>
           <article class="project-slide" data-project-slide>
-            <div class="project-copy"><div class="project-meta"><span class="chip" data-i18n="p4Chip1">SQL &amp; Datenmodellierung</span><span class="chip">Scrum Master</span></div><h3 data-i18n="p4Title">Hotelreservierungs-Datenbank.</h3><p data-i18n="p4Copy">Ich modellierte Hotel-, Zimmer-, Kunden-, Buchungs- und Rechnungsdaten und half dabei, daraus ein strukturiertes SQL-System zu entwickeln.</p><div class="practical-note" data-i18n="p4Note">Ein Datenbankprototyp mit relationalem Schema und Python-Datenzugriff.</div><a class="project-link" href="https://github.com/Haris-1-1/Hotelreservierungssystem" target="_blank" rel="noopener" data-i18n="openRepo">Repository öffnen ↗</a></div>
-            <div class="project-visual"><svg viewBox="0 0 520 340" role="img" aria-label="Hotel database relationship diagram"><g fill="none" stroke="#626269" stroke-width="3"><path d="M182 90H250V157"/><path d="M338 90H282V157"/><path d="M182 250H250V191"/><path d="M338 250H282V191"/></g><g font-family="-apple-system,Segoe UI,sans-serif"><g><rect x="38" y="48" width="144" height="82" rx="18" fill="#2b2b2f" stroke="#46464c"/><text x="62" y="78" fill="#f0f0f2" font-size="18" font-weight="700">HOTEL</text><text x="62" y="106" fill="#8e8e95" font-size="14">hotel_id · location</text></g><g><rect x="338" y="48" width="144" height="82" rx="18" fill="#2b2b2f" stroke="#46464c"/><text x="362" y="78" fill="#f0f0f2" font-size="18" font-weight="700">ROOM</text><text x="362" y="106" fill="#8e8e95" font-size="14">room_id · type</text></g><g><rect x="188" y="136" width="144" height="82" rx="18" fill="#78a9ff"/><text x="212" y="166" fill="#171719" font-size="18" font-weight="800">BOOKING</text><text x="212" y="194" fill="#252529" font-size="14">date · status · price</text></g><g><rect x="38" y="218" width="144" height="82" rx="18" fill="#2b2b2f" stroke="#46464c"/><text x="62" y="248" fill="#f0f0f2" font-size="18" font-weight="700">CUSTOMER</text><text x="62" y="276" fill="#8e8e95" font-size="14">customer_id · contact</text></g><g><rect x="338" y="218" width="144" height="82" rx="18" fill="#2b2b2f" stroke="#46464c"/><text x="362" y="248" fill="#f0f0f2" font-size="18" font-weight="700">INVOICE</text><text x="362" y="276" fill="#8e8e95" font-size="14">amount · payment</text></g><rect x="221" y="290" width="78" height="34" rx="17" fill="#202023" stroke="#515157"/><text x="260" y="312" text-anchor="middle" fill="#c7c7cc" font-size="14" font-weight="700">3NF</text></g></svg></div>
+            <div class="project-copy">
+              <div class="project-meta"><span class="chip" data-i18n="p12Chip1">Berichtsautomatisierung</span><span class="chip" data-i18n="individualWork">Eigenes Projekt</span></div>
+              <h3 data-i18n="p12Title">3,29 Millionen Veloausleihen in vier Berichten</h3>
+              <p data-i18n="p12Copy">Ich habe zwei Jahre Bike-Sharing-Daten ausgewertet. Ein R-Skript erzeugt aus einer einzigen Quarto-Vorlage vier Saisonberichte.</p>
+              <div class="practical-note" data-i18n="p12Note">Der Veloverleih verzeichnete im Sommer im Schnitt 5’644 Ausleihen pro Tag, im Winter 2’604.</div>
+            </div>
+            <div class="project-visual"><svg viewBox="0 0 520 340" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif"><text x="24" y="37" font-size="21" fill="#f3f7fc" font-weight="660" text-anchor="start" data-english="Daily bike rentals">Veloausleihen pro Tag</text><text x="24" y="65" font-size="16" fill="#afc0d5" font-weight="500" text-anchor="start" data-english="Average by season  ·  2011–2012">Tagesmittel je Saison  ·  2011–2012</text><path d="M24 278H496" stroke="#899db0"/><rect x="50" y="209" width="66" height="69" rx="5" fill="#99b6fa"/><text x="83" y="197" font-size="21" fill="#f5f7fc" font-weight="650" text-anchor="middle" data-english="2,604">2’604</text><text x="83" y="309" font-size="17" fill="#d3e1ed" font-weight="500" text-anchor="middle" data-english="Winter">Winter</text><rect x="168" y="147" width="66" height="131" rx="5" fill="#92cde7"/><text x="201" y="135" font-size="21" fill="#f5f7fc" font-weight="650" text-anchor="middle" data-english="4,992">4’992</text><text x="201" y="309" font-size="17" fill="#d3e1ed" font-weight="500" text-anchor="middle" data-english="Spring">Frühling</text><rect x="286" y="129" width="66" height="149" rx="5" fill="#74dec4"/><text x="319" y="117" font-size="21" fill="#f5f7fc" font-weight="650" text-anchor="middle" data-english="5,644">5’644</text><text x="319" y="309" font-size="17" fill="#d3e1ed" font-weight="500" text-anchor="middle" data-english="Summer">Sommer</text><rect x="404" y="154" width="66" height="124" rx="5" fill="#fcc39c"/><text x="437" y="142" font-size="21" fill="#f5f7fc" font-weight="650" text-anchor="middle" data-english="4,728">4’728</text><text x="437" y="309" font-size="17" fill="#d3e1ed" font-weight="500" text-anchor="middle" data-english="Autumn">Herbst</text></svg></div>
           </article>
           <article class="project-slide" data-project-slide>
-            <div class="project-copy"><div class="project-meta"><span class="chip" data-i18n="p5Chip1">Signalverarbeitung</span><span class="chip" data-i18n="individualWork">Einzelarbeit</span></div><h3 data-i18n="p5Title">Signalverarbeitung mit Solardaten.</h3><p data-i18n="p5Copy">Ich untersuchte reale Strahlungsdaten mit Abtastung, Korrelation und Faltung und verglich die Verfahren in drei Notebooks.</p><div class="practical-note" data-i18n="p5Note">Die Experimente zeigen, wie Messintervalle, Rauschen und Glättung den Informationsgehalt verändern.</div><a class="project-link" href="https://github.com/Haris-1-1/gbsv" target="_blank" rel="noopener" data-i18n="openRepo">Repository öffnen ↗</a></div>
+            <div class="project-copy">
+              <div class="project-meta"><span class="chip" data-i18n="p9Chip1">Datenqualität</span><span class="chip" data-i18n="individualWork">Eigenes Projekt</span></div>
+              <h3 data-i18n="p9Title">101 von 100 Punkten?</h3>
+              <p data-i18n="p9Copy">Ein automatischer Report zeigte 101 als höchsten Prüfungswert an. Beim Prüfen der 6’607 Zeilen fiel mir auf, dass dieser Wert ausserhalb der angenommenen Skala lag.</p>
+              <div class="practical-note" data-i18n="p9Note">Nach der Bereinigung blieben 6’377 Datensätze für fünf Analysen zu Lernzeit, Anwesenheit und Prüfungsergebnissen.</div><a class="project-link" href="https://github.com/Haris-1-1/EDA" target="_blank" rel="noopener" data-i18n="openRepo">Repository öffnen ↗</a>
+            </div>
+            <div class="project-visual"><svg viewBox="0 0 520 340" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif"><text x="24" y="37" font-size="21" fill="#f3f7fc" font-weight="660" text-anchor="start" data-english="Data quality check">Prüfung der Datenqualität</text><text x="24" y="68" font-size="17" fill="#bbcadf" font-weight="500" text-anchor="start" data-english="Exam score  /  assumed range 0–100">Prüfungspunkte  /  angenommener Bereich 0–100</text><rect x="24" y="97" width="472" height="105" rx="12" fill="#344251"/><text x="47" y="142" font-size="33" fill="#ffbe96" font-weight="680" text-anchor="start" data-english="101">101</text><text x="47" y="178" font-size="19" fill="#ffcca9" font-weight="500" text-anchor="start" data-english="Outside the expected range">Ausserhalb des Wertebereichs</text><path d="M354 137H453" stroke="#a0b6cd" stroke-width="4"/><path d="M453 127V147" stroke="#adc0d4" stroke-width="3"/><circle cx="473" cy="137" r="7" fill="#ffae84"/><text x="24" y="264" font-size="37" fill="#fff" font-weight="680" text-anchor="start" data-english="6,607">6’607</text><text x="24" y="296" font-size="18" fill="#dce6f2" font-weight="500" text-anchor="start" data-english="Original rows">Ausgangszeilen</text><path d="M194 254H267M256 243L267 254L256 265" fill="none" stroke="#8196ad" stroke-width="3"/><text x="320" y="264" font-size="37" fill="#7de3c7" font-weight="680" text-anchor="start" data-english="6,377">6’377</text><text x="320" y="296" font-size="18" fill="#dce6f2" font-weight="500" text-anchor="start" data-english="After cleaning">Nach Bereinigung</text></svg></div>
+          </article>
+          <article class="project-slide" data-project-slide>
+            <div class="project-copy">
+              <div class="project-meta"><span class="chip" data-i18n="p5Chip1">Signalverarbeitung</span><span class="chip" data-i18n="individualWork">Eigenes Projekt</span></div>
+              <h3 data-i18n="p5Title">Was verpasst ein Solarsensor in 30 Minuten?</h3>
+              <p data-i18n="p5Copy">Mit Strahlungsdaten von MeteoSchweiz aus Bern/Zollikofen simulierte ich Messungen im Abstand von 10, 15 und 30 Minuten.</p>
+              <div class="practical-note" data-i18n="p5Note">Bei 30 Minuten war der Rekonstruktionsfehler im Modell fast siebenmal so gross wie bei 15 Minuten.</div><a class="project-link" href="https://github.com/Haris-1-1/gbsv" target="_blank" rel="noopener" data-i18n="openRepo">Repository öffnen ↗</a>
+            </div>
             <div class="project-visual"><svg viewBox="0 0 520 300" role="img" aria-label="Comparison of a smooth signal and sampled data points"><g stroke="#343439" stroke-width="1"><path d="M40 70H480M40 150H480M40 230H480"/><path d="M80 35V260M160 35V260M240 35V260M320 35V260M400 35V260"/></g><path d="M40 150C84 56 128 56 172 150S260 244 304 150S392 56 436 150S472 224 480 216" fill="none" stroke="#78a9ff" stroke-width="5" stroke-linecap="round"/><g fill="#ff9f7a"><circle cx="40" cy="150" r="7"/><circle cx="95" cy="66" r="7"/><circle cx="150" cy="110" r="7"/><circle cx="205" cy="211" r="7"/><circle cx="260" cy="230" r="7"/><circle cx="315" cy="129" r="7"/><circle cx="370" cy="69" r="7"/><circle cx="425" cy="128" r="7"/><circle cx="480" cy="216" r="7"/></g><g stroke="#686870" stroke-width="2" stroke-dasharray="5 6"><path d="M95 66V260M150 110V260M205 211V260M260 230V260M315 129V260M370 69V260M425 128V260"/></g></svg></div>
           </article>
           <article class="project-slide" data-project-slide>
-            <div class="project-copy"><div class="project-meta"><span class="chip" data-i18n="p6Chip1">Python-Algorithmen</span><span class="chip" data-i18n="individualWork">Einzelarbeit</span></div><h3 data-i18n="p6Title">Pac-Man Priority Queue.</h3><p data-i18n="p6Copy">Ich implementierte und testete eine Prioritätswarteschlange von Grund auf, einschliesslich automatischer Sortierung sowie Speichern und Laden.</p><div class="practical-note" data-i18n="p6Note">Diese Datenstruktur kann effiziente Wegsuche und Aufgabenplanung unterstützen.</div></div>
+            <div class="project-copy">
+              <div class="project-meta"><span class="chip" data-i18n="p4Chip1">Datenbanken</span><span class="chip">Scrum Master</span></div>
+              <h3 data-i18n="p4Title">Von der Hotelbuchung bis zur Rechnung</h3>
+              <p data-i18n="p4Copy">Als Scrum Master arbeitete ich am Datenmodell für ein Hotelreservierungssystem mit. Unser Prototyp verbindet zehn SQL-Tabellen mit einer Python-Anwendung.</p>
+              <div class="practical-note" data-i18n="p4Note">Über eine Buchung lässt sich nachvollziehen, wer welches Zimmer für welchen Zeitraum reserviert hat und welche Rechnung dazugehört.</div><a class="project-link" href="https://github.com/Haris-1-1/Hotelreservierungssystem" target="_blank" rel="noopener" data-i18n="openRepo">Repository öffnen ↗</a>
+            </div>
+            <div class="project-visual"><svg viewBox="0 0 520 340" role="img" aria-label="Hotel database relationship diagram"><g fill="none" stroke="#626269" stroke-width="3"><path d="M182 90H250V157"/><path d="M338 90H282V157"/><path d="M182 250H250V191"/><path d="M338 250H282V191"/></g><g font-family="-apple-system,Segoe UI,sans-serif"><g><rect x="38" y="48" width="144" height="82" rx="18" fill="#2b2b2f" stroke="#46464c"/><text x="62" y="78" fill="#f0f0f2" font-size="18" font-weight="700">HOTEL</text><text x="62" y="106" fill="#8e8e95" font-size="14">hotel_id · location</text></g><g><rect x="338" y="48" width="144" height="82" rx="18" fill="#2b2b2f" stroke="#46464c"/><text x="362" y="78" fill="#f0f0f2" font-size="18" font-weight="700">ROOM</text><text x="362" y="106" fill="#8e8e95" font-size="14">room_id · type</text></g><g><rect x="188" y="136" width="144" height="82" rx="18" fill="#78a9ff"/><text x="212" y="166" fill="#171719" font-size="18" font-weight="800">BOOKING</text><text x="212" y="194" fill="#252529" font-size="14">date · status · price</text></g><g><rect x="38" y="218" width="144" height="82" rx="18" fill="#2b2b2f" stroke="#46464c"/><text x="62" y="248" fill="#f0f0f2" font-size="18" font-weight="700">CUSTOMER</text><text x="62" y="276" fill="#8e8e95" font-size="14">customer_id · contact</text></g><g><rect x="338" y="218" width="144" height="82" rx="18" fill="#2b2b2f" stroke="#46464c"/><text x="362" y="248" fill="#f0f0f2" font-size="18" font-weight="700">INVOICE</text><text x="362" y="276" fill="#8e8e95" font-size="14">amount · payment</text></g><rect x="221" y="290" width="78" height="34" rx="17" fill="#202023" stroke="#515157"/><text x="260" y="312" text-anchor="middle" fill="#c7c7cc" font-size="14" font-weight="700">3NF</text></g></svg></div>
+          </article>
+          <article class="project-slide" data-project-slide>
+            <div class="project-copy">
+              <div class="project-meta"><span class="chip" data-i18n="p8Chip1">Datenvisualisierung</span><span class="chip">UX Research</span></div>
+              <h3 data-i18n="p8Title">Wenn Balken Unterschiede übertreiben</h3>
+              <p data-i18n="p8Copy">Ich liess vier Personen laut erklären, wie sie drei Diagramme zu Schulleistungen lesen. Ihre Rückmeldungen zeigten mir, wo die Darstellung in die Irre führen konnte.</p>
+              <div class="practical-note" data-i18n="p8Note">Ich setzte die Balkenachse auf null und machte überlagerte Messpunkte durch Transparenz sichtbar.</div><a class="project-link" href="https://github.com/Haris-1-1/GDV" target="_blank" rel="noopener" data-i18n="openRepo">Repository öffnen ↗</a>
+            </div>
+            <div class="project-visual"><svg viewBox="0 0 520 300" role="img" aria-label="Three student performance visualizations and four test participants"><g fill="#2b2b2f" stroke="#46464c"><rect x="42" y="45" width="128" height="150" rx="18"/><rect x="196" y="45" width="128" height="150" rx="18"/><rect x="350" y="45" width="128" height="150" rx="18"/></g><g fill="#78a9ff"><rect x="67" y="135" width="18" height="38" rx="4"/><rect x="94" y="110" width="18" height="63" rx="4"/><rect x="121" y="76" width="18" height="97" rx="4"/></g><path d="M217 158L244 119L270 136L303 76" fill="none" stroke="#ff9f7a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><g fill="none" stroke="#78a9ff" stroke-width="10"><circle cx="414" cy="120" r="42" stroke-dasharray="170 100"/></g><g fill="#8e8e95"><circle cx="211" cy="247" r="13"/><circle cx="244" cy="247" r="13"/><circle cx="277" cy="247" r="13"/><circle cx="310" cy="247" r="13"/></g><path d="M340 247H414" stroke="#66666d" stroke-width="3"/><path d="M404 237L415 247L404 257" fill="none" stroke="#66666d" stroke-width="3"/></svg></div>
+          </article>
+          <article class="project-slide" data-project-slide>
+            <div class="project-copy">
+              <div class="project-meta"><span class="chip" data-i18n="p2Chip1">Reinforcement Learning</span><span class="chip" data-i18n="teamProject">Teamprojekt</span></div>
+              <h3 data-i18n="p2Title">Kaufen, halten oder verkaufen?</h3>
+              <p data-i18n="p2Copy">Ich entwickelte im Team einen Agenten für simulierte Handelsentscheidungen. An historischen Bitcoin-Kursen verglichen wir drei Lernverfahren.</p>
+              <div class="practical-note" data-i18n="p2Note">Bei jedem simulierten Handel berücksichtigten wir Gebühren und mögliche Abweichungen vom erwarteten Preis.</div><a class="project-link" href="https://github.com/Haris-1-1/Reinforcement-Learning-Trading-Bot-RLTrader-" target="_blank" rel="noopener" data-i18n="openRepo">Repository öffnen ↗</a>
+            </div>
+            <div class="project-visual"><svg viewBox="0 0 520 340" role="img" aria-label="Trading decision process"><g stroke="#343439" stroke-width="1"><path d="M42 68H478M42 130H478M42 192H478M42 254H478"/></g><g stroke-linecap="round"><g stroke="#8e8e95" stroke-width="4"><path d="M72 205V119"/><path d="M132 247V153"/><path d="M192 206V101"/><path d="M252 177V82"/><path d="M312 208V127"/><path d="M372 153V70"/><path d="M432 126V54"/></g><g><rect x="61" y="145" width="22" height="42" rx="4" fill="#78a9ff"/><rect x="121" y="183" width="22" height="43" rx="4" fill="#ff9f7a"/><rect x="181" y="124" width="22" height="57" rx="4" fill="#78a9ff"/><rect x="241" y="104" width="22" height="48" rx="4" fill="#78a9ff"/><rect x="301" y="145" width="22" height="42" rx="4" fill="#ff9f7a"/><rect x="361" y="91" width="22" height="43" rx="4" fill="#78a9ff"/><rect x="421" y="70" width="22" height="38" rx="4" fill="#78a9ff"/></g><path d="M70 238C126 214 153 224 195 172S265 151 313 161S386 99 444 78" fill="none" stroke="#d8d8dc" stroke-width="4" stroke-dasharray="8 9"/></g><g font-family="-apple-system,Segoe UI,sans-serif"><rect x="75" y="282" width="105" height="38" rx="19" fill="#2d2d31" stroke="#44444a"/><text x="127" y="306" text-anchor="middle" fill="#c8c8cd" font-size="15">STATE</text><path d="M184 301H229" stroke="#67676e" stroke-width="2"/><path d="M222 294L230 301L222 308" fill="none" stroke="#67676e" stroke-width="2"/><rect x="235" y="282" width="105" height="38" rx="19" fill="#2d2d31" stroke="#44444a"/><text x="287" y="306" text-anchor="middle" fill="#c8c8cd" font-size="15">ACTION</text><path d="M344 301H389" stroke="#67676e" stroke-width="2"/><path d="M382 294L390 301L382 308" fill="none" stroke="#67676e" stroke-width="2"/><rect x="395" y="282" width="78" height="38" rx="19" fill="#2d2d31" stroke="#44444a"/><text x="434" y="306" text-anchor="middle" fill="#c8c8cd" font-size="15">REWARD</text></g></svg></div>
+          </article>
+          <article class="project-slide" data-project-slide>
+            <div class="project-copy">
+              <div class="project-meta"><span class="chip" data-i18n="p13Chip1">Agentic AI</span><span class="chip" data-i18n="conceptProject">Konzept im Team</span></div>
+              <h3 data-i18n="p13Title">Kann eine KI ihren Python-Code korrigieren?</h3>
+              <p data-i18n="p13Copy">In einem Dreierteam planen wir einen KI-Assistenten für die erste Datenanalyse. Er soll Python-Code ausführen, Fehlermeldungen auswerten und den nächsten Versuch anpassen.</p>
+              <div class="practical-note" data-i18n="p13Note">Fehlt etwa eine Spalte, soll der Assistent die tatsächlichen Spaltennamen prüfen und seine Abfrage korrigieren.</div>
+            </div>
+            <div class="project-visual"><svg viewBox="0 0 500 320" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#7894a3" stroke-width="4"><path d="M250 160L120 86M250 160L380 86M250 160L120 238M250 160L380 238"/></g><g fill="#394653" stroke="#9bc6be" stroke-width="3"><rect x="194" y="112" width="112" height="96" rx="14"/><rect x="70" y="52" width="100" height="68" rx="12"/><rect x="330" y="52" width="100" height="68" rx="12"/><rect x="70" y="204" width="100" height="68" rx="12"/><rect x="330" y="204" width="100" height="68" rx="12"/></g><g fill="#e5eaed" font-size="16" font-family="monospace" text-anchor="middle"><text x="250" y="151">DATA</text><text x="250" y="178">+ CODE</text><text x="120" y="93">PLAN</text><text x="380" y="93">TOOLS</text><text x="120" y="245">CHECK</text><text x="380" y="245">REFLECT</text></g><circle cx="250" cy="160" r="8" fill="#ff9b78"/></svg></div>
+          </article>
+          <article class="project-slide" data-project-slide>
+            <div class="project-copy">
+              <div class="project-meta"><span class="chip" data-i18n="p6Chip1">Algorithmen</span><span class="chip" data-i18n="individualWork">Eigenes Projekt</span></div>
+              <h3 data-i18n="p6Title">Welche Aufgabe kommt zuerst?</h3>
+              <p data-i18n="p6Copy">Ich habe in Python eine Prioritätswarteschlange entwickelt. Eine dringende Aufgabe rückt nach vorn, auch wenn sie zuletzt eingetroffen ist.</p>
+              <div class="practical-note" data-i18n="p6Note">Auch nach einem Neustart kann das Programm mit der gespeicherten Reihenfolge der Aufgaben weiterarbeiten.</div>
+            </div>
             <div class="project-visual"><svg viewBox="0 0 520 300" role="img" aria-label="Min heap priority queue"><g stroke="#5c5c63" stroke-width="4"><path d="M260 70L150 145M260 70L370 145M150 145L95 225M150 145L205 225M370 145L315 225M370 145L425 225"/></g><g font-family="-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="750" text-anchor="middle"><g fill="#78a9ff"><circle cx="260" cy="62" r="38"/><text x="260" y="70" fill="#171719">1</text></g><g fill="#2d2d31" stroke="#505057"><circle cx="150" cy="142" r="34"/><circle cx="370" cy="142" r="34"/><circle cx="95" cy="226" r="30"/><circle cx="205" cy="226" r="30"/><circle cx="315" cy="226" r="30"/><circle cx="425" cy="226" r="30"/></g><g fill="#dedee2"><text x="150" y="150">3</text><text x="370" y="150">4</text><text x="95" y="234">8</text><text x="205" y="234">9</text><text x="315" y="234">6</text><text x="425" y="234">7</text></g></g></svg></div>
           </article>
           <article class="project-slide" data-project-slide>
-            <div class="project-copy"><div class="project-meta"><span class="chip" data-i18n="p7Chip1">Data Wrangling</span><span class="chip" data-i18n="teamProject">Gruppenprojekt</span></div><h3 data-i18n="p7Title">Data Wrangling: Fahrzeuge &amp; Siedlungsdichte.</h3><p data-i18n="p7Copy">Ich analysierte drei Schweizer Datensätze, prüfte ihre Qualität und untersuchte mögliche Verknüpfungen.</p><div class="practical-note" data-i18n="p7Note">Diese Vorarbeit schafft die Datengrundlage für spätere Vergleiche von Fahrzeugantrieben und Siedlungsdichte.</div><a class="project-link" href="https://github.com/Y-Akinci/vehicle-types-density-ch" target="_blank" rel="noopener" data-i18n="openRepo">Repository öffnen ↗</a></div>
-            <div class="project-visual"><svg viewBox="0 0 520 300" role="img" aria-label="Vehicle data and population density comparison"><g fill="#2b2b2f" stroke="#48484f"><rect x="45" y="48" width="190" height="204" rx="22"/><rect x="285" y="48" width="190" height="204" rx="22"/></g><g fill="#78a9ff"><circle cx="90" cy="95" r="8"/><circle cx="135" cy="125" r="8"/><circle cx="190" cy="85" r="8"/><circle cx="105" cy="184" r="8"/><circle cx="172" cy="205" r="8"/></g><g fill="#ff9f7a"><circle cx="325" cy="86" r="7"/><circle cx="355" cy="108" r="7"/><circle cx="385" cy="75" r="7"/><circle cx="420" cy="112" r="7"/><circle cx="448" cy="82" r="7"/><circle cx="333" cy="168" r="7"/><circle cx="375" cy="188" r="7"/><circle cx="416" cy="160" r="7"/><circle cx="451" cy="202" r="7"/></g><g stroke="#8e8e95" stroke-width="6" stroke-linecap="round"><path d="M78 232H202"/><path d="M318 232H442"/></g><path d="M241 150H279" stroke="#66666d" stroke-width="3"/><path d="M269 140L280 150L269 160" fill="none" stroke="#66666d" stroke-width="3"/></svg></div>
+            <div class="project-copy">
+              <div class="project-meta"><span class="chip" data-i18n="p10Chip1">Informationsdesign</span><span class="chip" data-i18n="individualWork">Eigenes Projekt</span></div>
+              <h3 data-i18n="p10Title">Welches KI-Tool passt zur Aufgabe?</h3>
+              <p data-i18n="p10Copy">Ich entwickelte einen Webguide, der ChatGPT, Claude, Gemini und Perplexity nach sechs Kriterien vergleicht.</p>
+              <div class="practical-note" data-i18n="p10Note">Am Beispiel einer Seminararbeit zeige ich, wie ich die Werkzeuge für Recherche, Quellenprüfung und Schreiben kombiniere.</div><a class="project-link" href="https://github.com/Haris-1-1/Githubpages-KI-im-studienalltag" target="_blank" rel="noopener" data-i18n="openRepo">Repository öffnen ↗</a>
+            </div>
+            <div class="project-visual"><svg viewBox="0 0 500 320" xmlns="http://www.w3.org/2000/svg"><path d="M60 160H440M250 35V285" stroke="#aab7c74a" stroke-width="2"/><g fill="#364553" stroke="#a6c6bd"><rect x="78" y="55" width="145" height="75" rx="10"/><rect x="277" y="55" width="145" height="75" rx="10"/><rect x="78" y="190" width="145" height="75" rx="10"/><rect x="277" y="190" width="145" height="75" rx="10"/></g><g fill="#e4e9ef" font-family="sans-serif" font-size="19" text-anchor="middle"><text x="150" y="100">ChatGPT</text><text x="350" y="100">Claude</text><text x="150" y="235">Gemini</text><text x="350" y="235">Perplexity</text></g></svg></div>
           </article>
-          <article class="project-slide" data-project-slide>
-            <div class="project-copy"><div class="project-meta"><span class="chip" data-i18n="p8Chip1">Datenvisualisierung</span><span class="chip" data-i18n="p8Chip2">Benutzertests</span></div><h3 data-i18n="p8Title">Einflussfaktoren auf Schulleistungen.</h3><p data-i18n="p8Copy">Ich analysierte einen Lerndatensatz und erstellte drei Visualisierungen zu Lerngewohnheiten, sozialen Faktoren und Motivation.</p><div class="practical-note" data-i18n="p8Note">Nach Rückmeldungen von vier Testpersonen verbesserte ich jede Visualisierung.</div><a class="project-link" href="https://github.com/Haris-1-1/GDV" target="_blank" rel="noopener" data-i18n="openRepo">Repository öffnen ↗</a></div>
-            <div class="project-visual"><svg viewBox="0 0 520 300" role="img" aria-label="Three student performance visualizations and four test participants"><g fill="#2b2b2f" stroke="#46464c"><rect x="42" y="45" width="128" height="150" rx="18"/><rect x="196" y="45" width="128" height="150" rx="18"/><rect x="350" y="45" width="128" height="150" rx="18"/></g><g fill="#78a9ff"><rect x="67" y="135" width="18" height="38" rx="4"/><rect x="94" y="110" width="18" height="63" rx="4"/><rect x="121" y="76" width="18" height="97" rx="4"/></g><path d="M217 158L244 119L270 136L303 76" fill="none" stroke="#ff9f7a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><g fill="none" stroke="#78a9ff" stroke-width="10"><circle cx="414" cy="120" r="42" stroke-dasharray="170 100"/></g><g fill="#8e8e95"><circle cx="211" cy="247" r="13"/><circle cx="244" cy="247" r="13"/><circle cx="277" cy="247" r="13"/><circle cx="310" cy="247" r="13"/></g><path d="M340 247H414" stroke="#66666d" stroke-width="3"/><path d="M404 237L415 247L404 257" fill="none" stroke="#66666d" stroke-width="3"/></svg></div>
-          </article><article class="project-slide" data-project-slide>
-  <div class="project-copy"><div class="project-meta"><span class="chip" data-i18n="p9Chip1">Explorative Datenanalyse</span><span class="chip" data-i18n="individualWork">Einzelarbeit</span></div><h3 data-i18n="p9Title">Datenqualität &amp; explorative Analyse.</h3><p data-i18n="p9Copy">Ich prüfte einen automatischen Datenreport kritisch, bereinigte den Datensatz und ergänzte fünf gezielte eigene Analysen.</p><div class="practical-note" data-i18n="p9Note">Von 6’607 Ausgangszeilen zu nachvollziehbaren Befunden: Datenqualität prüfen, Muster erklären und Grenzen einordnen.</div><a class="project-link" href="https://github.com/Haris-1-1/EDA" target="_blank" rel="noopener" data-i18n="openRepo">Repository öffnen ↗</a></div>
-  <div class="project-visual"><svg viewBox="0 0 500 320" xmlns="http://www.w3.org/2000/svg"><g stroke="#ffffff12"><path d="M50 60H450M50 120H450M50 180H450M50 240H450M100 40V270M200 40V270M300 40V270M400 40V270"/></g><g fill="#84a6d4"><circle cx="75" cy="245" r="7"/><circle cx="110" cy="210" r="7"/><circle cx="145" cy="232" r="7"/><circle cx="185" cy="180" r="7"/><circle cx="220" cy="197" r="7"/><circle cx="250" cy="147" r="7"/><circle cx="290" cy="157" r="7"/><circle cx="330" cy="102" r="7"/><circle cx="375" cy="112" r="7"/><circle cx="420" cy="65" r="7"/></g><path d="M65 248L440 70" fill="none" stroke="#b7d2c9" stroke-width="3" stroke-dasharray="8 7"/><circle cx="180" cy="70" r="17" fill="none" stroke="#ffb58d" stroke-width="2"/><circle cx="180" cy="70" r="5" fill="#ffb58d"/><text x="50" y="303" fill="#d8dde6" font-size="14" font-family="monospace">EDA · QUALITY · INSIGHT</text></svg></div>
-</article>
-<article class="project-slide" data-project-slide>
-  <div class="project-copy"><div class="project-meta"><span class="chip" data-i18n="p10Chip1">Web &amp; Kommunikation</span><span class="chip" data-i18n="individualWork">Einzelarbeit</span></div><h3 data-i18n="p10Title">KI-Tools im Studienalltag.</h3><p data-i18n="p10Copy">Ich strukturierte meine Erfahrungen mit vier KI-Werkzeugen als visuellen Webguide mit Vergleichsmatrix und konkreten Arbeitsabläufen.</p><div class="practical-note" data-i18n="p10Note">Technische Möglichkeiten verständlich vermitteln und auf die Bedürfnisse einer Zielgruppe ausrichten.</div><a class="project-link" href="https://github.com/Haris-1-1/Githubpages-KI-im-studienalltag" target="_blank" rel="noopener" data-i18n="openRepo">Repository öffnen ↗</a></div>
-  <div class="project-visual"><svg viewBox="0 0 500 320" xmlns="http://www.w3.org/2000/svg"><path d="M60 160H440M250 35V285" stroke="#aab7c74a" stroke-width="2"/><g fill="#364553" stroke="#a6c6bd"><rect x="78" y="55" width="145" height="75" rx="10"/><rect x="277" y="55" width="145" height="75" rx="10"/><rect x="78" y="190" width="145" height="75" rx="10"/><rect x="277" y="190" width="145" height="75" rx="10"/></g><g fill="#e4e9ef" font-family="sans-serif" font-size="19" text-anchor="middle"><text x="150" y="100">ChatGPT</text><text x="350" y="100">Claude</text><text x="150" y="235">Gemini</text><text x="350" y="235">Perplexity</text></g></svg></div>
-</article>
-<article class="project-slide" data-project-slide>
-  <div class="project-copy"><div class="project-meta"><span class="chip" data-i18n="p11Chip1">Interaktive Visualisierung</span><span class="chip">FHNW</span></div><h3 data-i18n="p11Title">Interactive Visualization (IVI).</h3><p data-i18n="p11Copy">Der FHNW-Projektauftrag sieht ein Dashboard vor, mit dem Nutzer komplexe Daten filtern und vergleichen können.</p><div class="practical-note" data-i18n="p11Note">Aktueller Stand: Projektauftrag dokumentiert; Datensatz, Umsetzung und Nutzertests sind noch offen.</div></div>
-  <div class="project-visual"><svg viewBox="0 0 500 320" xmlns="http://www.w3.org/2000/svg"><rect x="46" y="42" width="408" height="236" rx="18" fill="#303944"/><rect x="70" y="68" width="245" height="82" rx="8" fill="#3d4a58"/><path d="M92 126L128 98L166 114L206 82L250 106L290 78" fill="none" stroke="#7da7ff" stroke-width="5"/><g fill="#ff9f78"><circle cx="92" cy="126" r="6"/><circle cx="128" cy="98" r="6"/><circle cx="166" cy="114" r="6"/><circle cx="206" cy="82" r="6"/><circle cx="250" cy="106" r="6"/><circle cx="290" cy="78" r="6"/></g><rect x="334" y="68" width="92" height="18" rx="9" fill="#dce8ec"/><rect x="334" y="100" width="72" height="18" rx="9" fill="#8fbdb6"/><rect x="334" y="132" width="82" height="18" rx="9" fill="#dce8ec"/><g fill="#7898c8"><rect x="76" y="194" width="54" height="54" rx="5"/><rect x="146" y="174" width="54" height="74" rx="5"/><rect x="216" y="206" width="54" height="42" rx="5"/></g><rect x="302" y="178" width="124" height="70" rx="8" fill="#d9e4e7"/><path d="M318 228L342 202L366 214L392 190L414 204" fill="none" stroke="#4f7078" stroke-width="4"/></svg></div>
-</article>
-<article class="project-slide" data-project-slide>
-  <div class="project-copy"><div class="project-meta"><span class="chip" data-i18n="p12Chip1">Reproduzierbare Berichte</span><span class="chip" data-i18n="individualWork">Einzelarbeit</span></div><h3 data-i18n="p12Title">Automatisierte Berichte mit R &amp; Quarto.</h3><p data-i18n="p12Copy">Ich plane, wiederkehrende Datenauswertungen als flexible, parametrisierte Berichte zu automatisieren.</p><div class="practical-note" data-i18n="p12Note">Das Projekt befindet sich nach dem dokumentierten Stand in der Planungsphase.</div></div>
-  <div class="project-visual"><svg viewBox="0 0 500 320" xmlns="http://www.w3.org/2000/svg"><rect x="92" y="44" width="230" height="238" rx="10" fill="#f0f2f4"/><path d="M270 44L322 96H270Z" fill="#bccad0"/><rect x="122" y="84" width="92" height="32" rx="6" fill="#42596b"/><text x="168" y="106" text-anchor="middle" fill="#f3f6f7" font-size="20" font-family="monospace">R</text><g fill="#86a8d9"><rect x="122" y="148" width="26" height="72"/><rect x="164" y="174" width="26" height="46"/><rect x="206" y="128" width="26" height="92"/><rect x="248" y="158" width="26" height="62"/></g><path d="M336 116H420M392 90L420 116L392 142" fill="none" stroke="#ff9d75" stroke-width="8"/><rect x="338" y="176" width="96" height="82" rx="10" fill="#34404c"/><path d="M356 198H414M356 216H402M356 234H410" stroke="#dbe4e7" stroke-width="6"/></svg></div>
-</article>
-<article class="project-slide" data-project-slide>
-  <div class="project-copy"><div class="project-meta"><span class="chip" data-i18n="p13Chip1">Agentic AI</span><span class="chip" data-i18n="teamProject">Gruppenprojekt</span></div><h3 data-i18n="p13Title">Automated EDA mit Agentic AI.</h3><p data-i18n="p13Copy">In einem dreiköpfigen Hochschulprojekt planen wir einen KI-Assistenten, der Daten untersucht, Python-Code ausführt und Fehler reflektiert.</p><div class="practical-note" data-i18n="p13Note">Projektziel dokumentiert; ein funktionsfähiger Prototyp und mein persönlicher Beitrag sind noch nicht belegt.</div></div>
-  <div class="project-visual"><svg viewBox="0 0 500 320" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#7894a3" stroke-width="4"><path d="M250 160L120 86M250 160L380 86M250 160L120 238M250 160L380 238"/></g><g fill="#394653" stroke="#9bc6be" stroke-width="3"><rect x="194" y="112" width="112" height="96" rx="14"/><rect x="70" y="52" width="100" height="68" rx="12"/><rect x="330" y="52" width="100" height="68" rx="12"/><rect x="70" y="204" width="100" height="68" rx="12"/><rect x="330" y="204" width="100" height="68" rx="12"/></g><g fill="#e5eaed" font-size="16" font-family="monospace" text-anchor="middle"><text x="250" y="151">DATA</text><text x="250" y="178">+ CODE</text><text x="120" y="93">PLAN</text><text x="380" y="93">TOOLS</text><text x="120" y="245">CHECK</text><text x="380" y="245">REFLECT</text></g><circle cx="250" cy="160" r="8" fill="#ff9b78"/></svg></div>
-</article>
-
         </div>
-        <div class="carousel-controls"><div class="carousel-nav"><button class="carousel-button" id="projectPrev" type="button" aria-label="Previous project">←</button><button class="carousel-button" id="projectNext" type="button" aria-label="Next project">→</button></div><div class="carousel-status"><div class="carousel-dots" aria-label="Choose project"><button class="carousel-dot" type="button" aria-label="Projekt 1" aria-current="true"></button><button class="carousel-dot" type="button" aria-label="Projekt 2" aria-current="false"></button><button class="carousel-dot" type="button" aria-label="Projekt 3" aria-current="false"></button><button class="carousel-dot" type="button" aria-label="Projekt 4" aria-current="false"></button><button class="carousel-dot" type="button" aria-label="Projekt 5" aria-current="false"></button><button class="carousel-dot" type="button" aria-label="Projekt 6" aria-current="false"></button><button class="carousel-dot" type="button" aria-label="Projekt 7" aria-current="false"></button><button class="carousel-dot" type="button" aria-label="Projekt 8" aria-current="false"></button><button class="carousel-dot" type="button" aria-label="Projekt 9" aria-current="false"></button><button class="carousel-dot" type="button" aria-label="Projekt 10" aria-current="false"></button><button class="carousel-dot" type="button" aria-label="Projekt 11" aria-current="false"></button><button class="carousel-dot" type="button" aria-label="Projekt 12" aria-current="false"></button><button class="carousel-dot" type="button" aria-label="Projekt 13" aria-current="false"></button></div><span class="carousel-counter" id="projectCounter" aria-live="polite">01 / 08</span></div></div>
+        <div class="carousel-controls"><div class="carousel-nav"><button class="carousel-button" id="projectPrev" type="button" aria-label="Previous project">←</button><button class="carousel-button" id="projectNext" type="button" aria-label="Next project">→</button></div><div class="carousel-status"><div class="carousel-dots" aria-label="Choose project"><button class="carousel-dot" type="button" aria-label="Projekt 1" aria-current="true"></button><button class="carousel-dot" type="button" aria-label="Projekt 2" aria-current="false"></button><button class="carousel-dot" type="button" aria-label="Projekt 3" aria-current="false"></button><button class="carousel-dot" type="button" aria-label="Projekt 4" aria-current="false"></button><button class="carousel-dot" type="button" aria-label="Projekt 5" aria-current="false"></button><button class="carousel-dot" type="button" aria-label="Projekt 6" aria-current="false"></button><button class="carousel-dot" type="button" aria-label="Projekt 7" aria-current="false"></button><button class="carousel-dot" type="button" aria-label="Projekt 8" aria-current="false"></button><button class="carousel-dot" type="button" aria-label="Projekt 9" aria-current="false"></button><button class="carousel-dot" type="button" aria-label="Projekt 10" aria-current="false"></button><button class="carousel-dot" type="button" aria-label="Projekt 11" aria-current="false"></button><button class="carousel-dot" type="button" aria-label="Projekt 12" aria-current="false"></button><button class="carousel-dot" type="button" aria-label="Projekt 13" aria-current="false"></button></div><span class="carousel-counter" id="projectCounter" aria-live="polite">01 / 13</span></div></div>
       </div>
     </div></section>
     <section class="section cv-section" id="cv"><div class="container"><div class="cv-layout">
@@ -414,35 +486,856 @@ let autoButton = null;
       en: {
         navJourney: 'Journey', navProjects: 'Projects', navContact: 'Contact', explore: 'Explore', heroRole: 'Data Science & Artificial Intelligence', heroCopy: 'A data science student with a scientific background, combining precise work with practical digital solutions.',
         journeyTitle: 'From the laboratory to data science.', journeyCopy: 'My path combines scientific precision, technical education, business understanding and applied data work. Each stage added a different perspective to how I analyse problems and build solutions.', timePresent: '2026 bis present', journey1Title: 'BSc Data Science & Artificial Intelligence', journey1Copy: 'Machine learning, data analysis, algorithms and visual communication.', journey2Title: 'Business Artificial Intelligence studies', journey2Copy: 'Business processes, data-driven applications and decision-making.', journey3Title: 'Technical Vocational Baccalaureate', journey3Copy: 'Technical and academic preparation for applied university studies.', journey4Title: 'Laboratory Technician EFZ', journey4Copy: 'Hands-on scientific work with a strong focus on accuracy, quality and structured processes.',
-        projectsTitle: 'Projects beyond the résumé.', projectsCopy: 'A compact selection of repositories and hands-on work that complements my experience. The focus is simple: the problem, what I built and why it is useful.', teamProject: 'Team project', individualWork: 'Individual work', openRepo: 'Open repository ↗',
-        p1Chip1: 'Machine learning', p1Title: 'Energy forecasting.', p1Copy: 'I helped build a system that uses electricity, weather and calendar data to predict future energy demand.', p1Note: 'Useful for planning energy supply and identifying unusual consumption patterns.',
-        p2Chip1: 'Decision systems', p2Title: 'Trading decision agent.', p2Copy: 'I worked on an automated agent that learns from historical market data and makes trading decisions under realistic conditions.', p2Note: 'The project considered costs, changing prices and the risks of uncertain decisions.',
-        p3Chip1: 'AI assistant', p3Title: 'Customer-service chatbot.', p3Copy: 'I helped design an assistant that answers product questions, recommends suitable models and supports bookings and handovers.', p3Note: 'It guides customers from their first question to a clear next step.',
-        p4Chip1: 'SQL & data modelling', p4Title: 'Hotel reservation database.', p4Copy: 'I modelled hotel, room, customer, booking and invoice data and helped turn the design into a structured SQL system.', p4Note: 'A maintainable data foundation for everyday reservation processes.',
-        p5Chip1: 'Signal processing', p5Title: 'Digital signal sampling.', p5Copy: 'I examined how different sampling rates change a digital signal and when important information starts to disappear.', p5Note: 'Relevant to reliable measurements in sensors, audio and other digital systems.',
-        p6Chip1: 'Python algorithms', p6Title: 'Pac-Man priority queue.', p6Copy: 'I implemented and tested a priority queue from scratch, including automatic ordering and saving and loading its state.', p6Note: 'This data structure can support efficient pathfinding and task scheduling.',
-        p7Chip1: 'Data analysis', p7Title: 'Vehicles and population density.', p7Copy: 'I explored three Swiss datasets, checked their quality and investigated whether they could be combined reliably.', p7Note: 'The groundwork supports analysis of how vehicle types differ between municipalities.',
-        p8Chip1: 'Data visualization', p8Chip2: 'User testing', p8Title: 'Student performance factors.', p8Copy: 'I analysed a learning dataset and created three visualizations about study habits, social factors and motivation.', p8Note: 'I improved every chart after feedback from four test participants.',
+        openRepo: 'Open repository ↗',
         contactTitle: 'Let’s build something useful with data.', contactCopy: 'Open to conversations about data science, machine learning and student opportunities.', sendEmail: 'Send an email', footer: '© 2026 Haris Salii · Data Science Portfolio'
       },
       de: {
         navJourney: 'Werdegang', navProjects: 'Projekte', navContact: 'Kontakt', explore: 'Weiter', heroRole: 'Data Science & Künstliche Intelligenz', heroCopy: 'Data-Science-Student mit wissenschaftlichem Hintergrund, der präzises Arbeiten mit praktischen digitalen Lösungen verbindet.',
         journeyTitle: 'Vom Labor zur Data Science.', journeyCopy: 'Mein Weg verbindet wissenschaftliche Präzision, technische Bildung, wirtschaftliches Verständnis und angewandte Datenarbeit. Jede Station hat meine Sicht darauf erweitert, wie ich Probleme analysiere und Lösungen entwickle.', timePresent: '2026 bis heute', journey1Title: 'BSc Data Science & Artificial Intelligence', journey1Copy: 'Maschinelles Lernen, Datenanalyse, Algorithmen und visuelle Kommunikation.', journey2Title: 'Studium Business Artificial Intelligence', journey2Copy: 'Geschäftsprozesse, datenbasierte Anwendungen und Entscheidungsfindung.', journey3Title: 'Technische Berufsmaturität', journey3Copy: 'Technische und akademische Vorbereitung auf ein praxisorientiertes Studium.', journey4Title: 'Laborant EFZ', journey4Copy: 'Praktische wissenschaftliche Arbeit mit hohem Anspruch an Genauigkeit, Qualität und strukturierte Prozesse.',
-        projectsTitle: 'Projekte neben dem Lebenslauf.', projectsCopy: 'Eine kompakte Auswahl an Repositories und praktischen Arbeiten, die meine Erfahrung ergänzen. Im Mittelpunkt stehen das Problem, meine Umsetzung und der konkrete Nutzen.', teamProject: 'Gruppenprojekt', individualWork: 'Einzelarbeit', openRepo: 'Repository öffnen ↗',
-        p1Chip1: 'Machine Learning', p1Title: 'Energieprognose.', p1Copy: 'Ich half beim Aufbau eines Systems, das Strom-, Wetter- und Kalenderdaten nutzt, um den zukünftigen Energiebedarf vorherzusagen.', p1Note: 'Hilfreich für die Planung der Energieversorgung und das Erkennen ungewöhnlicher Verbrauchsmuster.',
-        p2Chip1: 'Entscheidungssysteme', p2Title: 'Trading-Entscheidungsagent.', p2Copy: 'Ich arbeitete an einem automatisierten Agenten, der aus historischen Marktdaten lernt und unter realistischen Bedingungen Handelsentscheidungen trifft.', p2Note: 'Das Projekt berücksichtigt Kosten, Preisveränderungen und die Risiken unsicherer Entscheidungen.',
-        p3Chip1: 'KI-Assistent', p3Title: 'Kundenservice-Chatbot.', p3Copy: 'Ich half bei der Entwicklung eines Assistenten, der Produktfragen beantwortet, passende Modelle empfiehlt sowie Buchungen und Übergaben unterstützt.', p3Note: 'Er begleitet Kundinnen und Kunden von der ersten Frage bis zum nächsten sinnvollen Schritt.',
-        p4Chip1: 'SQL & Datenmodellierung', p4Title: 'Hotelreservierungs-Datenbank.', p4Copy: 'Ich modellierte Hotel-, Zimmer-, Kunden-, Buchungs- und Rechnungsdaten und half dabei, daraus ein strukturiertes SQL-System zu entwickeln.', p4Note: 'Eine wartbare Datengrundlage für alltägliche Reservierungsprozesse.',
-        p5Chip1: 'Signalverarbeitung', p5Title: 'Digitale Signalabtastung.', p5Copy: 'Ich untersuchte, wie verschiedene Abtastraten ein digitales Signal verändern und ab wann wichtige Informationen verloren gehen.', p5Note: 'Relevant für zuverlässige Messungen in Sensoren, Audio- und anderen digitalen Systemen.',
-        p6Chip1: 'Python-Algorithmen', p6Title: 'Pac-Man Priority Queue.', p6Copy: 'Ich implementierte und testete eine Prioritätswarteschlange von Grund auf, einschliesslich automatischer Sortierung sowie Speichern und Laden.', p6Note: 'Diese Datenstruktur kann effiziente Wegsuche und Aufgabenplanung unterstützen.',
-        p7Chip1: 'Datenanalyse', p7Title: 'Fahrzeuge und Siedlungsdichte.', p7Copy: 'Ich untersuchte drei Schweizer Datensätze, prüfte ihre Qualität und analysierte, ob sie zuverlässig verbunden werden können.', p7Note: 'Diese Vorarbeit ermöglicht Vergleiche von Fahrzeugtypen zwischen verschiedenen Gemeinden.',
-        p8Chip1: 'Datenvisualisierung', p8Chip2: 'Benutzertests', p8Title: 'Einflussfaktoren auf Schulleistungen.', p8Copy: 'Ich analysierte einen Lerndatensatz und erstellte drei Visualisierungen zu Lerngewohnheiten, sozialen Faktoren und Motivation.', p8Note: 'Nach Rückmeldungen von vier Testpersonen verbesserte ich jede Visualisierung.',
+        openRepo: 'Repository öffnen ↗',
         contactTitle: 'Lassen Sie uns mit Daten etwas Nützliches entwickeln.', contactCopy: 'Offen für Gespräche über Data Science, Machine Learning und Einstiegsmöglichkeiten.', sendEmail: 'E-Mail senden', footer: '© 2026 Haris Salii · Data-Science-Portfolio'
       }
     };
 
-const projectEvidence=[{"repo":"https://github.com/Haris-1-1/Energy-Forecasting-Anomaly-Detection-Basel","source":"https://github.com/Haris-1-1/Energy-Forecasting-Anomaly-Detection-Basel/blob/main/README.md","de":{"context":"Machine-Learning-Projekt · FHNW · Teamarbeit","preview":"Von der Datenaufbereitung bis zum Vergleich unterschiedlicher Prognosehorizonte.","facts":["15-Minuten-Daten","24-Stunden-Prognose","LightGBM"],"approach":["Verbrauchs-, Wetter- und Kalenderdaten zu einer konsistenten Zeitreihe zusammenführen; Zeitzonen und Sommerzeit berücksichtigen.","Vergangene Verbrauchswerte, Wettermerkmale und zyklische Kalenderinformationen als erklärende Merkmale aufbereiten.","Kurzfristige und mehrstufige Prognosen getrennt auswerten und Modelle für eine erneute Verwendung speichern."],"outcome":"Das Repository dokumentiert eine Datenpipeline, trainierte LightGBM-Modelle und den Vergleich direkter sowie rekursiver Tagesprognosen. So wird nachvollziehbar, wie aus Rohdaten eine überprüfbare Prognose entsteht.","skills":["Zeitreihen aufbereiten","Feature Engineering","Modelle vergleichen","Ergebnisse dokumentieren"],"scope":"Studienprojekt im Team mit Fokus auf Datenaufbereitung und Prognoseverfahren."},"en":{"context":"Machine learning project · FHNW · Team project","preview":"From data preparation to comparing different forecast horizons.","facts":["15-minute data","24-hour forecast","LightGBM"],"approach":["Combine consumption, weather and calendar data into a consistent time series, accounting for time zones and daylight saving time.","Prepare lagged consumption, weather features and cyclical calendar information as model inputs.","Evaluate short-term and multi-step forecasts separately and save models for reuse."],"outcome":"The repository documents a data pipeline, trained LightGBM models and a comparison of direct and recursive daily forecasts. It makes the path from raw data to an evaluated forecast traceable.","skills":["Time-series preparation","Feature engineering","Model comparison","Technical documentation"],"scope":"A team study project focused on data preparation and forecasting methods."}},{"repo":"https://github.com/Haris-1-1/Reinforcement-Learning-Trading-Bot-RLTrader-","source":"https://github.com/Haris-1-1/Reinforcement-Learning-Trading-Bot-RLTrader-/blob/main/README.md","de":{"context":"Reinforcement-Learning-Projekt · Teamarbeit","preview":"Agentenvergleich, realistische Transaktionskosten und nachvollziehbare Testbedingungen.","facts":["Q-Learning · DQN · PPO","Gebühren & Slippage","Out-of-Sample-Tests"],"approach":["Mehrere Lernverfahren in einer historischen Handelsumgebung vergleichen, bevor die DQN-Variante weiterentwickelt wird.","Zeitlichen Kontext und technische Indikatoren einbeziehen; mit Action Masking unzulässige Entscheidungen ausschliessen.","Den Agenten unter definierten Gebühren und Slippage gegen einfache Referenzstrategien prüfen."],"outcome":"Dokumentiert sind mehrere Entwicklungsphasen bis zu einem Dueling-Double-DQN-Agenten, Trainingsskripte, gespeicherte Modelle und Vergleichsauswertungen. Der praktische Wert liegt im strukturierten Aufbau und Test eines Entscheidungssystems.","skills":["Experimentdesign","Reinforcement Learning","Baseline-Vergleiche","Modellbewertung"],"scope":"Historische Simulationen mit definierten Testzeiträumen, Transaktionskosten und Referenzstrategien."},"en":{"context":"Reinforcement learning project · Team project","preview":"Agent comparison, realistic transaction costs and explicit test conditions.","facts":["Q-learning · DQN · PPO","Fees & slippage","Out-of-sample tests"],"approach":["Compare learning methods in a historical trading environment before developing the DQN approach further.","Include temporal context and technical indicators, with action masking to rule out invalid decisions.","Test the agent against simple reference strategies under defined fees and slippage."],"outcome":"The repository documents development stages leading to a Dueling Double DQN agent, training scripts, saved models and comparative evaluations. Its practical value is the structured implementation and testing of a decision system.","skills":["Experiment design","Reinforcement learning","Baseline comparison","Model evaluation"],"scope":"Historical simulations with defined test periods, transaction costs and reference strategies."}},{"repo":"https://github.com/Haris-1-1/Tesla-Customer-Chatbot","source":"https://github.com/Haris-1-1/Tesla-Customer-Chatbot/blob/main/README.md","de":{"context":"Kundenservice-Prototyp · Teamarbeit","preview":"Sechs Dialogabläufe verbinden Produktberatung, Terminbuchung und menschlichen Support.","facts":["6 Workflows","Wissensbasis & RAG","Voiceflow · Make"],"approach":["Modellberatung und Produktfragen als Kernanwendungen definieren und mit nachvollziehbaren Dialogwegen umsetzen.","Eine Wissensbasis für Antworten nutzen und Regeln für vollständige sowie plausible Kundeneingaben ergänzen.","Terminbuchung und Bestätigungen anbinden; Anfragen an menschlichen Support weitergeben, wenn der Bot nicht weiterhilft."],"outcome":"Der dokumentierte Prototyp verbindet sechs Workflows mit Voiceflow, Make, Calendly und Google Sheets. Er zeigt, wie KI-Antworten in einen vollständigen Serviceprozess eingebettet werden können.","skills":["Anforderungen eingrenzen","Conversation Design","Prozessintegration","Ausnahmefälle behandeln"],"scope":"Studentischer Serviceprototyp am Beispiel Tesla."},"en":{"context":"Customer-service prototype · Team project","preview":"Six conversation flows connect product advice, booking and human support.","facts":["6 workflows","Knowledge base & RAG","Voiceflow · Make"],"approach":["Define model advice and product questions as core use cases and implement clear conversational paths.","Use a knowledge base for answers and validation rules for complete, plausible customer input.","Connect booking and confirmation steps, with escalation to human support when the bot cannot resolve a request."],"outcome":"The documented prototype connects six workflows using Voiceflow, Make, Calendly and Google Sheets. It demonstrates how AI responses can be integrated into a complete service process.","skills":["Scoping requirements","Conversation design","Process integration","Exception handling"],"scope":"Student service prototype using Tesla as an example."}},{"repo":"https://github.com/Haris-1-1/Hotelreservierungssystem","source":"https://github.com/Haris-1-1/Hotelreservierungssystem/blob/main/database/hotel_reservation_samp_scriptle.sql","de":{"context":"Datenbankprojekt · Teamarbeit","preview":"Fachliche Buchungsprozesse in ein relationales Datenmodell übersetzen.","facts":["ER- & UML-Modelle","SQL · SQLite","Python-Datenzugriff"],"approach":["Hotels, Zimmer, Gäste, Buchungen und Rechnungen als zusammenhängende fachliche Einheiten modellieren.","Beziehungen und Schlüssel im Datenbankschema abbilden und die Struktur mit Diagrammen dokumentieren.","Datenzugriff, fachliche Logik und Modelle im Python-Prototyp voneinander trennen."],"outcome":"Vorhanden sind ER-/UML-Diagramme, ein SQL-Schema, eine SQLite-Datenbank und eine Python-Zugriffsschicht. Der Schwerpunkt liegt auf einer verständlichen Datenstruktur für Reservierungsabläufe.","skills":["Datenmodellierung","Relationale Beziehungen","SQL","Strukturierte Teamarbeit"],"scope":"Datenbank- und Anwendungsprototyp; Schwerpunkt auf Modellierung und Datenzugriff."},"en":{"context":"Database project · Team project","preview":"Translate booking processes into a relational data model.","facts":["ER & UML models","SQL · SQLite","Python data access"],"approach":["Model hotels, rooms, guests, bookings and invoices as connected business entities.","Represent relationships and keys in a database schema and document its structure through diagrams.","Separate data access, business logic and models in the Python prototype."],"outcome":"The repository contains ER/UML diagrams, an SQL schema, an SQLite database and a Python data-access layer. The focus is a clear data structure for reservation processes.","skills":["Data modelling","Relational design","SQL","Structured teamwork"],"scope":"Database and application prototype focused on modelling and data access."}},{"repo":"https://github.com/Haris-1-1/gbsv","source":"https://github.com/Haris-1-1/gbsv/tree/main/gbsv_mc1/notebooks","de":{"context":"Signalverarbeitung · Einzelarbeit · MeteoSwiss-Daten","preview":"Drei ausgeführte Notebooks zu Abtastung, Mustererkennung und stabiler Rekonstruktion.","facts":["3 Notebooks","Reale Strahlungsdaten","Kontrollierte Experimente"],"approach":["Messintervalle von 10, 15 und 30 Minuten vergleichen und Aliasing an einer kontrollierten Modellreferenz untersuchen.","Mit Auto- und Kreuzkorrelation Tagesstrukturen und wiederkehrende Signalformen suchen; Vorlagenlänge und Störungen variieren.","Faltung selbst implementieren, mit NumPy prüfen und regulierte Entfaltung unter kontrolliertem Rauschen vergleichen."],"outcome":"Die ausgeführten Notebooks machen den Zielkonflikt zwischen weniger Messpunkten, Glättung und Informationserhalt sichtbar. Vergleichbare Fehlergrössen und dokumentierte Parameter begründen die Wahl der jeweiligen Verfahren.","skills":["Signalverarbeitung","Numerische Implementierung","Robustheitsprüfung","Fachliche Interpretation"],"scope":"Messfenster aus Bern/Zollikofen; das feinere Referenzraster wird unter Modellannahmen rekonstruiert."},"en":{"context":"Signal processing · Individual work · MeteoSwiss data","preview":"Three executed notebooks on sampling, pattern detection and stable reconstruction.","facts":["3 notebooks","Measured solar radiation","Controlled experiments"],"approach":["Compare sampling intervals of 10, 15 and 30 minutes and examine aliasing using a controlled model reference.","Use auto- and cross-correlation to identify daily patterns and recurring signal shapes, varying template length and disturbances.","Implement convolution manually, check it against NumPy and compare regularised deconvolution under controlled noise."],"outcome":"The executed notebooks illustrate the trade-off between fewer measurements, smoothing and information preservation. Comparable error measures and documented parameters support the choice of methods.","skills":["Signal processing","Numerical implementation","Robustness testing","Domain interpretation"],"scope":"Measurement windows from Bern/Zollikofen; the finer reference grid is reconstructed under modelling assumptions."}},{"de":{"context":"Algorithmen & Datenstrukturen · Einzelarbeit","preview":"Eine Datenstruktur selbst implementieren, testen und ihren Zustand speichern.","facts":["Min-Heap","Speichern & Laden","Python-Tests"],"approach":["Prioritäten in einer Min-Heap-Struktur abbilden und die automatische Reihenfolge sicherstellen.","Das Verhalten der selbst implementierten Warteschlange mit Tests prüfen.","Den Zustand speichern und wieder laden, damit die Datenstruktur über einen Programmlauf hinaus nutzbar bleibt."],"outcome":"Eine implementierte Priority Queue mit Tests und Persistenz. Der Baustein ist für Aufgaben geeignet, bei denen jeweils der Eintrag mit höchster Priorität verarbeitet werden soll.","skills":["Python","Datenstrukturen","Testen","Persistenz"],"scope":"Einzelarbeit mit Fokus auf Datenstrukturen und persistente Zustände."},"en":{"context":"Algorithms & data structures · Individual work","preview":"Implement and test a data structure and persist its state.","facts":["Min-heap","Save & load","Python tests"],"approach":["Represent priorities using a min-heap and maintain automatic ordering.","Test the behaviour of the custom queue implementation.","Save and reload its state so that the data structure can persist across program runs."],"outcome":"An implemented priority queue with tests and persistence, suitable as a building block for processing items in priority order.","skills":["Python","Data structures","Testing","Persistence"],"scope":"Individual work focused on data structures and persistent state."}},{"repo":"https://github.com/Y-Akinci/vehicle-types-density-ch","de":{"context":"Explorative Datenarbeit · Teamprojekt · Schweizer Gemeinden","preview":"Drei Datenquellen auf Qualität und verlässliche Verknüpfbarkeit prüfen.","facts":["3 Datensätze","Datenqualität","Gemeindevergleiche"],"approach":["Drei Schweizer Datensätze explorieren und ihre Struktur für die gemeinsame Fragestellung nachvollziehen.","Die Qualität der Daten und ihre Eignung für eine Zusammenführung untersuchen.","Die Datengrundlage für spätere Vergleiche von Fahrzeugtypen zwischen Gemeinden vorbereiten."],"outcome":"Meine dokumentierte Mitarbeit konzentriert sich auf Exploration und die Prüfung einer verlässlichen Datenverknüpfung. Diese Vorarbeit schafft die Basis für weitere Analysen von Fahrzeugtypen und Siedlungsdichte.","skills":["Datenexploration","Qualitätsprüfung","Datenintegration","Pandas"],"scope":"Projektphase: Exploration, Datenqualität und Vorbereitung der Zusammenführung."},"en":{"context":"Exploratory data work · Team project · Swiss municipalities","preview":"Check three sources for quality and reliable integration.","facts":["3 datasets","Data quality","Municipality comparisons"],"approach":["Explore three Swiss datasets and understand their structure in relation to the shared research question.","Examine data quality and suitability for combining the sources.","Prepare the data foundation for later comparisons of vehicle types between municipalities."],"outcome":"My documented involvement focuses on exploration and checking whether the datasets can be joined reliably. This groundwork supports further analysis of vehicle types and population density.","skills":["Data exploration","Quality checks","Data integration","Pandas"],"scope":"Project phase: exploration, data quality and preparation for integration."}},{"repo":"https://github.com/Haris-1-1/GDV","source":"https://github.com/Haris-1-1/GDV/blob/main/README_GDV%20(1).md","de":{"context":"Datenvisualisierung · FHNW · Einzelarbeit","preview":"Drei Visualisierungen, vier Testpersonen und nachvollziehbare Verbesserungen.","facts":["3 Visualisierungen","4 Testpersonen","Vorher/Nachher-Vergleich"],"approach":["Den Datensatz bereinigen und Fragestellungen zu Lernverhalten, sozialem Umfeld und Motivation auswählen.","Drei Diagramme gestalten und Aufgaben für eine Think-Aloud-Evaluation vorbereiten.","Rückmeldungen von vier Testpersonen auswerten und jede Grafik gezielt überarbeiten; Änderungen dokumentieren."],"outcome":"Das Repository enthält die ursprünglichen und verbesserten Diagramme, Analyse-Notebooks, anonymisierte Evaluationsnotizen sowie Bericht und Präsentation. Dadurch sind nicht nur die Grafiken, sondern auch die Designentscheidungen nachvollziehbar.","skills":["Datenkommunikation","Visualisierungsdesign","Nutzertests","Iterative Verbesserung"],"scope":"Synthetischer Lerndatensatz; Schwerpunkt auf verständlicher Darstellung und Nutzerevaluation."},"en":{"context":"Data visualization · FHNW · Individual work","preview":"Three visualizations, four test participants and documented refinements.","facts":["3 visualizations","4 participants","Before/after comparison"],"approach":["Clean the dataset and select questions about learning behaviour, social context and motivation.","Design three charts and prepare tasks for a think-aloud evaluation.","Analyse feedback from four participants and refine each chart, documenting the changes."],"outcome":"The repository includes original and revised charts, analysis notebooks, anonymised evaluation notes, a report and a presentation. Both the visuals and their design decisions can be traced.","skills":["Data communication","Visualization design","User evaluation","Iterative improvement"],"scope":"Synthetic learning dataset focused on clear presentation and user evaluation."}},{"repo":"https://github.com/Haris-1-1/EDA","source":"https://github.com/Haris-1-1/EDA/blob/main/Projekt/Mini-Challenge_EDA_Haris_Salii%20final.ipynb","de":{"context":"Explorative Datenanalyse · Einzelarbeit","preview":"Automatische Reports kritisch prüfen und durch fünf gezielte Analysen ergänzen.","facts":["6’607 Ausgangszeilen","5 eigene Analysen","Datenprüfung & Reflexion"],"approach":["Mit ydata-profiling einen Überblick erstellen und fehlende Werte, ungleiche Gruppen sowie unplausible Werte prüfen.","Unvollständige Zeilen und einen fachlich unplausiblen Prüfungswert bereinigen; ordinale Kategorien sinnvoll ordnen.","Fünf gezielte Auswertungen mit Balkendiagramm, Streudiagramm, Heatmap und Boxplot ergänzen und die Befunde kritisch einordnen."],"outcome":"Ein ausgeführtes Notebook mit bereinigten Daten, automatischem Profilbericht und fünf begründeten manuellen Analysen. Die Arbeit zeigt, wo ein automatisch erzeugter Report hilft und wo fachliche Prüfung und eigener Analysecode nötig sind.","skills":["Datenbereinigung","Explorative Analyse","Kritische Tool-Nutzung","Statistische Kommunikation"],"scope":"Eigenständige EDA-Arbeit auf demselben synthetischen Datensatz wie das Visualisierungsprojekt; Schwerpunkt auf Datenqualität und analytischer Interpretation."},"en":{"context":"Exploratory data analysis · Individual work","preview":"Critically review automated reports and extend them with five targeted analyses.","facts":["6,607 initial rows","5 custom analyses","Data checks & reflection"],"approach":["Create an overview with ydata-profiling and inspect missing values, uneven groups and implausible observations.","Handle incomplete rows and an implausible exam score, then order ordinal categories appropriately.","Add five targeted analyses using bar charts, a scatter plot, a heatmap and a box plot, with critical interpretation."],"outcome":"An executed notebook containing cleaned data, an automated profiling report and five reasoned manual analyses. It demonstrates where an automatic report helps and where domain checks and custom analysis code are needed.","skills":["Data cleaning","Exploratory analysis","Critical use of tools","Statistical communication"],"scope":"A separate EDA assignment on the same synthetic dataset as the visualization project, focused on data quality and analytical interpretation."}},{"repo":"https://github.com/Haris-1-1/Githubpages-KI-im-studienalltag","source":"https://github.com/Haris-1-1/Githubpages-KI-im-studienalltag/blob/main/index.html","de":{"context":"Webbasierter KI-Guide · FHNW · Eigenes Studienprojekt","preview":"Vier KI-Werkzeuge verständlich vergleichen und konkrete Arbeitsabläufe erklären.","facts":["4 KI-Werkzeuge","6 Vergleichskriterien","Visuelle Orientierung"],"approach":["Erfahrungen aus der Nutzung von ChatGPT, Claude, Gemini und Perplexity entlang konkreter Aufgaben strukturieren.","Eine visuelle Vergleichsmatrix mit Tool-Porträts und einer Übersicht nach sechs Kriterien verbinden.","Einen beispielhaften Arbeitsablauf, Anwendungstipps und die Quellen der Beschreibungen auf einer Website zusammenführen."],"outcome":"Eine umgesetzte Website mit Vergleichsmatrix, Tool-Erklärungen, Workflow und Quellenbereich. Die Arbeit macht ein technisches Thema für eine klar definierte Zielgruppe zugänglich.","skills":["Informationsstruktur","KI-Kompetenz vermitteln","Visuelle Kommunikation","Zielgruppenorientierung"],"scope":"Die Vergleiche beruhen auf persönlichen Erfahrungen im Studium und subjektiven Bewertungen."},"en":{"context":"Web-based AI guide · FHNW · Personal study project","preview":"Compare four AI tools clearly and explain practical workflows.","facts":["4 AI tools","6 comparison criteria","Visual guidance"],"approach":["Organise experience with ChatGPT, Claude, Gemini and Perplexity around specific tasks.","Combine a visual comparison matrix with tool profiles and a six-criteria overview.","Bring an example workflow, practical tips and source references together on a website."],"outcome":"An implemented website with a comparison matrix, tool explanations, a workflow and a sources section. The project makes a technical topic accessible to a defined audience.","skills":["Information structure","AI literacy","Visual communication","Audience awareness"],"scope":"Comparisons are based on personal study experience and subjective evaluations."}},{"de":{"context":"Interactive Visualization · FHNW · Konzeptphase","preview":"Ein interaktives Dashboard zum selbstständigen Filtern und Vergleichen komplexer Daten konzipieren.","facts":["2 ECTS","1 geplantes Dashboard","Abgabe: 18. Dezember 2026"],"approach":["Einen geeigneten Datensatz und eine konkrete Fragestellung für die interaktive Untersuchung auswählen.","Verknüpfte Visualisierungen und Filter konzipieren und mit einer passenden Technologie umsetzen.","Die Anwendung mit Nutzern testen und das Design anhand der Rückmeldungen schrittweise verbessern."],"outcome":"Bisher ist nur der offizielle Projektauftrag dokumentiert. Ein eigener Datensatz, eine umgesetzte Anwendung, Nutzertests und daraus abgeleitete Ergebnisse sind noch nicht nachgewiesen.","skills":["Projektumfang abgrenzen","Interaktion konzipieren","Visualisierung planen","Nutzertests vorbereiten"],"scope":"Konzeptphase. Genannte Technologien wie Plotly, Dash, Shiny oder D3.js sind Optionen aus dem Modulauftrag, aber noch nicht als tatsächlich verwendet belegt."},"en":{"context":"Interactive Visualization · FHNW · Concept phase","preview":"Design an interactive dashboard for independently filtering and comparing complex data.","facts":["2 ECTS","1 planned dashboard","Due: 18 December 2026"],"approach":["Select a suitable dataset and a focused question for interactive exploration.","Design linked visualizations and filters and implement them with an appropriate technology.","Test the application with users and refine the design based on their feedback."],"outcome":"Only the official project brief is documented so far. A selected dataset, implemented application, user tests and resulting findings have not yet been evidenced.","skills":["Scope the project","Design interactions","Plan visualizations","Prepare user testing"],"scope":"Concept phase. Technologies such as Plotly, Dash, Shiny or D3.js are options listed in the module brief, not tools confirmed as used."}},{"de":{"context":"Automatisierte Berichterstellung · R & Quarto · Planungsphase","preview":"Wiederkehrende Datenauswertungen als flexible und reproduzierbare Berichte vorbereiten.","facts":["Planungsphase","R & Quarto","Anpassbare Eingabewerte"],"approach":["Eine wiederkehrende Datenauswertung und die dafür benötigten Eingabewerte eingrenzen.","Analyse, Visualisierung und Berichtstext in einem reproduzierbaren Quarto-Dokument strukturieren.","Parameter so vorbereiten, dass Berichte mit neuen Eingaben effizient aktualisiert werden können."],"outcome":"Das Ziel ist ein flexibel aktualisierbarer Bericht für wiederkehrende Analysen. Nach dem bisher dokumentierten Stand befindet sich das Projekt in der Planung; ein fertiggestellter Bericht ist noch nicht belegt.","skills":["Reproduzierbarkeit planen","Parameter konzipieren","Berichte strukturieren","Automatisierung vorbereiten"],"scope":"Eigene Projektidee im Data-Science-Studium. Der aktuelle Nachweis umfasst Ziel und Technologieauswahl, nicht eine abgeschlossene Umsetzung."},"en":{"context":"Automated reporting · R & Quarto · Planning phase","preview":"Prepare recurring data analyses as flexible and reproducible reports.","facts":["Planning phase","R & Quarto","Adjustable inputs"],"approach":["Define a recurring analysis and the input values it requires.","Structure analysis, visualizations and explanatory text in a reproducible Quarto document.","Prepare parameters so reports can be updated efficiently with new inputs."],"outcome":"The goal is a report that can be updated flexibly for recurring analyses. According to the documented status, the project is still being planned and no completed report has been evidenced.","skills":["Plan reproducibility","Design parameters","Structure reports","Prepare automation"],"scope":"A personal project idea within the Data Science programme. Current evidence covers the goal and chosen technologies, not a completed implementation."}},{"de":{"context":"Agentic AI Challenge · FHNW · Gruppenprojekt mit 3 Personen","preview":"Einen KI-Assistenten für automatische Datenanalyse, Codeausführung und Fehlerreflexion planen.","facts":["3 Personen","4 Architekturprinzipien","Bericht max. 5’000 Wörter"],"approach":["Ein Open-Source-Sprachmodell mit einer kontrollierten Python-Umgebung für Datenanalyse verbinden.","Planning, Tool Use und Reflection zu einem mehrstufigen Analyseablauf mit Fehlerkorrektur kombinieren.","Mehrere spezialisierte Agenten koordinieren und das System anhand eines Datensatzes testen und bewerten."],"outcome":"Das geplante System soll repetitive Analyseschritte vereinfachen und verständliche Ergebnisse erzeugen. Ob bereits ein funktionsfähiger Prototyp entstanden ist, lässt sich aus den vorhandenen Informationen nicht belegen.","skills":["Agentenabläufe planen","Tool Use konzipieren","Fehlerreflexion vorsehen","Evaluation vorbereiten"],"scope":"Gruppenprojekt mit drei Personen. Die persönliche Rolle, konkrete Aufgabenteilung und bisherige Implementierung sind noch nicht dokumentiert."},"en":{"context":"Agentic AI Challenge · FHNW · Three-person team project","preview":"Plan an AI assistant for automated data analysis, code execution and error reflection.","facts":["3 people","4 architecture principles","Report: max. 5,000 words"],"approach":["Connect an open-source language model to a controlled Python environment for data analysis.","Combine planning, tool use and reflection in a multi-stage analysis workflow with error correction.","Coordinate specialised agents and test and evaluate the system using a dataset."],"outcome":"The planned system is intended to simplify repetitive analysis and produce understandable results. The available information does not establish whether a working prototype has already been created.","skills":["Plan agent workflows","Design tool use","Include error reflection","Prepare evaluation"],"scope":"A three-person group project. My personal role, task allocation and implementation progress are not yet documented."}}];
-const projectCopy={"de":{"p4Note":"Ein Datenbankprototyp mit relationalem Schema und Python-Datenzugriff.","p5Title":"Signalverarbeitung mit Solardaten.","p5Copy":"Ich untersuchte reale Strahlungsdaten mit Abtastung, Korrelation und Faltung und verglich die Verfahren in drei Notebooks.","p5Note":"Die Experimente zeigen, wie Messintervalle, Rauschen und Glättung den Informationsgehalt verändern.","p9Title":"Datenqualität & explorative Analyse.","p9Chip1":"Explorative Datenanalyse","p9Copy":"Ich prüfte einen automatischen Datenreport kritisch, bereinigte den Datensatz und ergänzte fünf gezielte eigene Analysen.","p9Note":"Von 6’607 Ausgangszeilen zu nachvollziehbaren Befunden: Datenqualität prüfen, Muster erklären und Grenzen einordnen.","p10Title":"KI-Tools im Studienalltag.","p10Chip1":"Web & Kommunikation","p10Copy":"Ich strukturierte meine Erfahrungen mit vier KI-Werkzeugen als visuellen Webguide mit Vergleichsmatrix und konkreten Arbeitsabläufen.","p10Note":"Technische Möglichkeiten verständlich vermitteln und auf die Bedürfnisse einer Zielgruppe ausrichten.","p7Chip1":"Data Wrangling","p7Title":"Data Wrangling: Fahrzeuge & Siedlungsdichte.","p7Copy":"Ich analysierte drei Schweizer Datensätze, prüfte ihre Qualität und untersuchte mögliche Verknüpfungen.","p7Note":"Diese Vorarbeit schafft die Datengrundlage für spätere Vergleiche von Fahrzeugantrieben und Siedlungsdichte.","p11Title":"Interactive Visualization (IVI).","p11Chip1":"Interaktive Visualisierung","p11Copy":"Der FHNW-Projektauftrag sieht ein Dashboard vor, mit dem Nutzer komplexe Daten filtern und vergleichen können.","p11Note":"Aktueller Stand: Projektauftrag dokumentiert; Datensatz, Umsetzung und Nutzertests sind noch offen.","p12Title":"Automatisierte Berichte mit R & Quarto.","p12Chip1":"Reproduzierbare Berichte","p12Copy":"Ich plane, wiederkehrende Datenauswertungen als flexible, parametrisierte Berichte zu automatisieren.","p12Note":"Das Projekt befindet sich nach dem dokumentierten Stand in der Planungsphase.","p13Title":"Automated EDA mit Agentic AI.","p13Chip1":"Agentic AI","p13Copy":"In einem dreiköpfigen Hochschulprojekt planen wir einen KI-Assistenten, der Daten untersucht, Python-Code ausführt und Fehler reflektiert.","p13Note":"Projektziel dokumentiert; ein funktionsfähiger Prototyp und mein persönlicher Beitrag sind noch nicht belegt.","approachLabel":"Vorgehen im Projekt","skillsLabel":"Gezeigte Fähigkeiten","sourceLabel":"Dokumentation ansehen ↗","factsLabel":"Auf einen Blick"},"en":{"p4Note":"A database prototype with a relational schema and Python data access.","p5Title":"Signal processing with solar data.","p5Copy":"I explored measured solar radiation through sampling, correlation and convolution, comparing the methods in three notebooks.","p5Note":"The experiments show how sampling intervals, noise and smoothing affect the information in a signal.","p9Title":"Data quality & exploratory analysis.","p9Chip1":"Exploratory data analysis","p9Copy":"I critically reviewed an automated data report, cleaned the dataset and added five targeted analyses of my own.","p9Note":"From 6,607 initial rows to traceable findings: check data quality, explain patterns and interpret limitations.","p10Title":"AI tools for studying.","p10Chip1":"Web & communication","p10Copy":"I organised my experience with four AI tools into a visual web guide with a comparison matrix and practical workflows.","p10Note":"Explain technical possibilities clearly and tailor information to a specific audience.","p7Chip1":"Data wrangling","p7Title":"Data wrangling: vehicles & population density.","p7Copy":"I explored three Swiss datasets, checked their quality and investigated possible ways to combine them.","p7Note":"This groundwork prepares later comparisons of vehicle powertrains and population density.","p11Title":"Interactive Visualization (IVI).","p11Chip1":"Interactive visualization","p11Copy":"The FHNW project brief calls for a dashboard that lets users filter and compare complex data.","p11Note":"Current status: the brief is documented; the dataset, implementation and user tests remain open.","p12Title":"Automated reporting with R & Quarto.","p12Chip1":"Reproducible reporting","p12Copy":"I plan to automate recurring data analyses as flexible, parameterised reports.","p12Note":"According to the documented status, the project is in the planning phase.","p13Title":"Automated EDA with Agentic AI.","p13Chip1":"Agentic AI","p13Copy":"In a three-person university project, we plan an AI assistant that inspects data, runs Python code and reflects on errors.","p13Note":"The project goal is documented; a working prototype and my personal contribution are not yet evidenced.","approachLabel":"Project approach","skillsLabel":"Skills demonstrated","sourceLabel":"View documentation ↗","factsLabel":"At a glance"}};
+const projectEvidence = [
+  {
+    "id": 11,
+    "de": {
+      "tag": "Gesundheitsdaten",
+      "title": "63’134 Verletzungsfälle auf einer Körperkarte",
+      "copy": "Ich entwickelte den Injury Body Explorer und bereitete dafür 65’499 Fälle aus US-Notaufnahmen auf. Ein Klick auf eine Körperregion zeigt Diagnosen und Altersverteilung.",
+      "note": "Bei 1’366 von 3’616 Knieverletzungen lautete die Diagnose Verstauchung oder Zerrung. Das sind knapp 38 %.",
+      "question": "Wie unterscheiden sich die Verletzungen am Knie bei Kindern und Erwachsenen?",
+      "contribution": "Ich entwickelte in Python ein Dashboard, das eine anklickbare Körperkarte mit zwei Diagrammen verbindet. Alter und Geschlecht lassen sich direkt filtern.",
+      "facts": [
+        "65’499 aufbereitete Fälle",
+        "63’134 Fälle auf der Karte",
+        "22 Körperregionen"
+      ],
+      "approach": [
+        "Ich übersetzte die Codes für Diagnosen und Körperregionen und rechnete Altersangaben für Säuglinge von Monaten in Jahre um.",
+        "2’365 Fälle ohne eindeutige Körperregion behielt ich im Gesamtdatensatz und nahm sie aus der Karte heraus.",
+        "Ich verknüpfte die Auswahl auf der Karte mit der Altersverteilung und der Rangliste der Diagnosen. Kleine Regionen sind auch über ein Menü erreichbar."
+      ],
+      "outcome": "Wer das Knie auswählt, sieht 3’616 erfasste Fälle. Davon waren 1’366 Verstauchungen oder Zerrungen und 920 Prellungen oder Schürfwunden. Mit dem Altersfilter lässt sich dieselbe Frage für eine bestimmte Gruppe untersuchen.",
+      "tech": "Python · pandas · Plotly · Dash",
+      "preview": "Wie aus 65’499 Datensätzen 22 auswählbare Körperregionen wurden.",
+      "scope": "Datengrundlage ist die US-Erhebung NEISS von 2014. Die Fallzahlen erlauben keine Aussage über das individuelle Verletzungsrisiko.",
+      "context": "Injury Body Explorer · Eigenes Projekt",
+      "skills": [
+        "Datenaufbereitung",
+        "Interaktive Visualisierung",
+        "Dashboard-Entwicklung",
+        "Nutzertests"
+      ]
+    },
+    "en": {
+      "tag": "Health data",
+      "title": "63,134 injuries on an interactive body map",
+      "copy": "I built the Injury Body Explorer and processed 65,499 US emergency department records. Selecting a body region reveals the patients’ ages and diagnoses.",
+      "note": "Sprains and strains were the largest group of knee injuries, accounting for 1,366 of 3,616 cases.",
+      "question": "How do knee injuries differ between children and adults?",
+      "contribution": "I built a Python dashboard that links a clickable body map to two charts. Users can filter the results by age and sex.",
+      "facts": [
+        "65,499 US emergency department visits",
+        "63,134 cases on the map",
+        "22 body regions"
+      ],
+      "approach": [
+        "I decoded diagnoses and body regions and converted infant ages from months to years.",
+        "I kept 2,365 records without a specific body region in the full dataset and excluded them from the map.",
+        "I linked the map to an age distribution and a ranked diagnosis chart. A menu makes smaller regions easy to select."
+      ],
+      "outcome": "Selecting the knee returns 3,616 cases, including 1,366 sprains or strains and 920 contusions or abrasions. The age filter lets users repeat the comparison for a particular group.",
+      "tech": "Python · pandas · Plotly · Dash",
+      "preview": "How 65,499 records became a map with 22 selectable regions.",
+      "scope": "The figures come from the 2014 US NEISS dataset. Recorded case counts cannot establish individual injury risk.",
+      "context": "Injury Body Explorer · Individual project",
+      "skills": [
+        "Data preparation",
+        "Interactive visualisation",
+        "Dashboard development",
+        "User testing"
+      ]
+    }
+  },
+  {
+    "id": 1,
+    "repo": "https://github.com/Haris-1-1/Energy-Forecasting-Anomaly-Detection-Basel",
+    "source": "https://github.com/Haris-1-1/Energy-Forecasting-Anomaly-Detection-Basel/blob/main/docs/Results.md",
+    "de": {
+      "tag": "Machine Learning",
+      "title": "Wie viel Strom braucht Basel in 15 Minuten?",
+      "copy": "Unser Team entwickelte ein Prognosemodell für Basel-Stadt. Wir kombinierten 481’959 Verbrauchsmessungen mit Wetter- und Kalenderdaten.",
+      "note": "Die Prognose für die nächste Viertelstunde wich im Test durchschnittlich um 1,19 % vom tatsächlichen Verbrauch ab.",
+      "question": "Wie verändert sich die Prognosequalität, wenn wir den Strombedarf für einen ganzen Tag vorhersagen?",
+      "contribution": "Gemeinsam mit meinem Team modellierte ich den Strombedarf mit LightGBM. Wir verglichen Kurzzeitprognosen mit zwei Verfahren für einen ganzen Tag.",
+      "facts": [
+        "481’959 Verbrauchsmesswerte",
+        "15 Minuten Vorlauf",
+        "1,19 % mittlerer absoluter Prozentfehler"
+      ],
+      "approach": [
+        "Wir brachten Verbrauch und Wetter auf eine gemeinsame Zeitachse und berücksichtigten die Zeitumstellung.",
+        "Das Modell erhielt frühere Verbrauchswerte, Wetterdaten und Kalendermerkmale wie die Tageszeit.",
+        "Für den Tagesvergleich sagten wir 96 Werte auf einmal oder schrittweise voraus."
+      ],
+      "outcome": "Der mittlere absolute Fehler für die nächste Viertelstunde lag im Test bei rund 413 kWh. Bei der Tagesprognose schnitt die schrittweise Variante im Vergleich der Tagesblöcke besser ab als die direkte Vorhersage aller 96 Werte.",
+      "tech": "Python · LightGBM · Zeitreihen",
+      "preview": "Wie sich eine Viertelstunde Vorlauf von einer Tagesprognose unterscheidet.",
+      "scope": "Die 1,19 % gelten für die 15-Minuten-Prognose im historischen Test. Für die Tagesprognosen standen gemessene Wetterdaten zur Verfügung.",
+      "context": "Strombedarf in Basel-Stadt · Teamprojekt",
+      "skills": [
+        "Zeitreihen aufbereiten",
+        "Feature Engineering",
+        "Modelle vergleichen",
+        "Ergebnisse dokumentieren"
+      ]
+    },
+    "en": {
+      "tag": "Machine learning",
+      "title": "How much electricity will Basel need in 15 minutes?",
+      "copy": "Our team developed a forecast for Basel-Stadt using 481,959 electricity readings alongside weather and calendar data.",
+      "note": "Our 15-minute forecast had a mean absolute percentage error of 1.19% on the test set.",
+      "question": "How does forecast quality change when the time horizon grows from 15 minutes to a full day?",
+      "contribution": "I helped build a LightGBM demand forecast. We compared predictions for the next interval with forecasts covering 96 quarter-hour intervals.",
+      "facts": [
+        "481,959 consumption readings",
+        "15-minute forecast horizon",
+        "1.19% mean absolute percentage error"
+      ],
+      "approach": [
+        "We aligned weather and consumption records on a single timeline, accounting for daylight saving time.",
+        "We used past consumption, weather and calendar features such as time of day.",
+        "We predicted the next 96 values either in one pass or one step at a time."
+      ],
+      "outcome": "The 15-minute forecast had a mean absolute error of about 413 kWh on the test set. In our day-by-day comparison, the stepwise forecast outperformed the model that predicted all 96 values at once.",
+      "tech": "Python · LightGBM · Time series",
+      "preview": "What changes when the forecast horizon grows from 15 minutes to 24 hours?",
+      "scope": "The 1.19% figure applies to the historical 15-minute test. The daily forecasts used observed weather data.",
+      "context": "Electricity demand in Basel-Stadt · Team project",
+      "skills": [
+        "Time-series preparation",
+        "Feature engineering",
+        "Model comparison",
+        "Technical documentation"
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "repo": "https://github.com/Y-Akinci/vehicle-types-density-ch",
+    "source": "https://github.com/Y-Akinci/vehicle-types-density-ch/blob/main/outputs/analysebericht.md",
+    "de": {
+      "tag": "Mobilitätsdaten",
+      "title": "Wo sind Hybridautos häufiger?",
+      "copy": "Ich prüfte drei Schweizer Datensätze und erstellte erste Grafiken. Im Team verglichen wir die Fahrzeugbestände von 160 Gemeinden im Kanton Zürich über 15 Jahre.",
+      "note": "In den 40 am dichtesten besiedelten Gemeinden lag der Hybridanteil 2024 im Median bei 10,9 %, in den 40 am dünnsten besiedelten bei 7,2 %.",
+      "question": "Hängt der Anteil von Elektro- und Hybridautos damit zusammen, wie dicht eine Gemeinde besiedelt ist?",
+      "contribution": "Ich untersuchte die Rohdaten, prüfte, wie sich die Tabellen verbinden lassen, und erstellte erste Visualisierungen für den Vergleich.",
+      "facts": [
+        "160 Zürcher Gemeinden",
+        "2010 bis 2024",
+        "4 Gruppen mit je 40 Gemeinden"
+      ],
+      "approach": [
+        "Wir verknüpften Fahrzeugbestände und Bevölkerungsdaten über die Gemeindenummer und das Jahr.",
+        "Wir berechneten für jede Gemeinde die Anteile der Antriebsarten und teilten die Gemeinden nach ihrer Einwohnerdichte ein.",
+        "Wir verglichen die Gruppen anhand des Medians und prüften, ob einzelne Flughafengemeinden das Ergebnis verzerrten."
+      ],
+      "outcome": "Bei Hybridautos betrug der Abstand zwischen den beiden äusseren Gruppen 2024 rund 3,7 Prozentpunkte. Bei reinen Elektroautos fiel der Zusammenhang mit der Einwohnerdichte deutlich schwächer aus.",
+      "tech": "Python · pandas · Datenintegration",
+      "preview": "Warum sich beim Elektroauto ein anderes Bild zeigt als beim Hybrid.",
+      "scope": "Die Auswertung beschreibt den Fahrzeugbestand. Aus dem Wohnort lässt sich keine Ursache für die Wahl eines Antriebs ableiten.",
+      "context": "Fahrzeugbestand im Kanton Zürich · Teamprojekt",
+      "skills": [
+        "Datenexploration",
+        "Qualitätsprüfung",
+        "Datenintegration",
+        "Visualisierung"
+      ]
+    },
+    "en": {
+      "tag": "Mobility data",
+      "title": "Where are hybrid cars most common?",
+      "copy": "I checked three Swiss datasets and created the first charts. Our team compared car registrations across 160 municipalities in the canton of Zurich over 15 years.",
+      "note": "In 2024, the median share of hybrids was 10.9% in the most densely populated group and 7.2% in the least dense group.",
+      "question": "How closely does the local mix of electric and hybrid cars follow population density?",
+      "contribution": "I explored the raw data, checked how to join the tables and built the first visual comparisons.",
+      "facts": [
+        "160 municipalities in Zurich canton",
+        "2010 to 2024",
+        "4 groups of 40 municipalities"
+      ],
+      "approach": [
+        "We matched vehicle and population records by municipality code and year.",
+        "We calculated the share of each powertrain in each municipality and grouped municipalities by population density.",
+        "We compared medians and tested how much the results changed when we excluded outliers near the airport."
+      ],
+      "outcome": "The gap in hybrid share between the two outer groups was 3.7 percentage points in 2024. For fully electric cars, the association with population density was much weaker.",
+      "tech": "Python · pandas · Data integration",
+      "preview": "Why the pattern looks different for fully electric cars.",
+      "scope": "These figures describe registered vehicles. They cannot explain why people choose a particular type of car.",
+      "context": "Car registrations in Zurich canton · Team project",
+      "skills": [
+        "Data exploration",
+        "Quality checks",
+        "Data integration",
+        "Data visualisation"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "repo": "https://github.com/Haris-1-1/Tesla-Customer-Chatbot",
+    "source": "https://github.com/Haris-1-1/Tesla-Customer-Chatbot/blob/main/README.md",
+    "de": {
+      "tag": "KI im Kundenservice",
+      "title": "Vom ersten Chat zur Probefahrt",
+      "copy": "Im Team entwickelte ich einen Chatbot für die Fahrzeugberatung. Er fragt nach den Bedürfnissen der Kundschaft, empfiehlt ein Modell und bietet direkt einen Termin an.",
+      "note": "Sechs Dialogabläufe verbinden Beratung, Buchung und die Übergabe an einen Menschen.",
+      "question": "Wie kommt jemand von der Frage «Welches Auto passt zu mir?» zu einer gebuchten Probefahrt?",
+      "contribution": "Ich arbeitete an einem Serviceprototyp mit, der freie Fragen und geführte Beratung in einem Chat verbindet.",
+      "facts": [
+        "4 Fahrzeugmodelle",
+        "6 Dialogabläufe",
+        "Terminbuchung im Chat"
+      ],
+      "approach": [
+        "Wir entwarfen eine Beratung mit gezielten Rückfragen für Personen, die noch kein Modell gewählt haben.",
+        "Für Produktfragen verknüpften wir den Assistenten mit einer Wissensbasis.",
+        "Wir integrierten Calendly für Probefahrten und Make für Bestätigungen und die Weiterleitung offener Anliegen."
+      ],
+      "outcome": "Wer eine Empfehlung erhält, kann im selben Gespräch Ausstattungsfragen stellen und eine Probefahrt vereinbaren. Für ungelöste Anliegen gibt es eine Übergabe an den persönlichen Support.",
+      "tech": "Voiceflow · RAG · Make · Calendly",
+      "preview": "Wie der Bot mit offenen Fragen und fehlenden Angaben umgeht.",
+      "scope": "Für diesen unabhängigen Prototyp nutzten wir vier Tesla-Modelle als Beispiel.",
+      "context": "Kundenservice · Prototyp im Team",
+      "skills": [
+        "Anforderungen eingrenzen",
+        "Conversation Design",
+        "Prozessintegration",
+        "Ausnahmefälle behandeln"
+      ]
+    },
+    "en": {
+      "tag": "Customer service AI",
+      "title": "From a chat to a test drive",
+      "copy": "I helped build a chatbot that asks drivers what they need, recommends a car and offers a test drive appointment in the same conversation.",
+      "note": "Six conversation flows connect product advice, booking and human support.",
+      "question": "How can a customer go from “Which car suits me?” to a booked test drive?",
+      "contribution": "I worked on a service prototype that combines open-ended questions with guided recommendations in one chat.",
+      "facts": [
+        "4 car models",
+        "6 conversation flows",
+        "In-chat booking"
+      ],
+      "approach": [
+        "We designed follow-up questions for customers who had not yet picked a model.",
+        "We connected a knowledge base to the assistant so it could answer product questions.",
+        "We integrated Calendly for test drives and Make for confirmations and support requests."
+      ],
+      "outcome": "After receiving a recommendation, a customer can ask about features and book a test drive without leaving the chat. Unresolved requests can go to a human support agent.",
+      "tech": "Voiceflow · RAG · Make · Calendly",
+      "preview": "How the assistant handles missing information and unresolved questions.",
+      "scope": "An independent prototype using four Tesla models as examples.",
+      "context": "Customer service · Team prototype",
+      "skills": [
+        "Scoping requirements",
+        "Conversation design",
+        "Process integration",
+        "Exception handling"
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "de": {
+      "tag": "Berichtsautomatisierung",
+      "title": "3,29 Millionen Veloausleihen in vier Berichten",
+      "copy": "Ich habe zwei Jahre Bike-Sharing-Daten ausgewertet. Ein R-Skript erzeugt aus einer einzigen Quarto-Vorlage vier Saisonberichte.",
+      "note": "Der Veloverleih verzeichnete im Sommer im Schnitt 5’644 Ausleihen pro Tag, im Winter 2’604.",
+      "question": "Wie lässt sich die Nachfrage nach Mietvelos über die Jahreszeiten vergleichen, ohne jeden Bericht von Hand zu erstellen?",
+      "contribution": "Ich schrieb die Auswertung in R und steuerte die Datenauswahl in Quarto über einen Saisonparameter. Alle vier Berichte verwenden dieselben Berechnungen.",
+      "facts": [
+        "731 Tage aus den Jahren 2011 und 2012",
+        "3’292’679 Ausleihen",
+        "1 Vorlage für 4 Saisonberichte"
+      ],
+      "approach": [
+        "Ich bereitete die Tagesdaten auf und ordnete Datum, Wetter und Saison den Ausleihzahlen zu.",
+        "Ich bündelte wiederkehrende Berechnungen in R-Funktionen und baute sie in eine Quarto-Vorlage ein.",
+        "Ein Skript erzeugt aus derselben Vorlage die vier Berichte mit den jeweiligen Kennzahlen und Grafiken."
+      ],
+      "outcome": "Im Sommer lagen die täglichen Ausleihen im Schnitt mehr als doppelt so hoch wie im Winter. Durch die gemeinsame Vorlage bleibt die Berechnung in allen vier Berichten identisch.",
+      "tech": "R · Quarto · renv",
+      "preview": "Was ein einziger Parameter an vier Saisonberichten ändert.",
+      "scope": "Die Saisonwerte folgen der Einteilung im UCI Bike Sharing Dataset. Verglichen werden Ausleihen pro Tag.",
+      "context": "Bike Sharing · Eigenes Projekt",
+      "skills": [
+        "Berichtsautomatisierung",
+        "R-Funktionen",
+        "Parametrisierung",
+        "Reproduzierbarkeit"
+      ]
+    },
+    "en": {
+      "tag": "Reporting automation",
+      "title": "3.29 million bike rentals in four reports",
+      "copy": "I analysed two years of daily bike rentals. A single Quarto template uses R to generate a separate report for each season.",
+      "note": "Daily rentals averaged 5,644 in summer and 2,604 in winter.",
+      "question": "How can we compare demand across seasons without rebuilding each report by hand?",
+      "contribution": "I wrote the analysis in R and used a season parameter in Quarto to select the data. All four reports share the same calculations.",
+      "facts": [
+        "731 days in 2011 and 2012",
+        "3,292,679 rentals",
+        "1 template for 4 seasonal reports"
+      ],
+      "approach": [
+        "I prepared the daily records and matched rental counts to dates, weather and seasons.",
+        "I turned recurring calculations into R functions and used them in a Quarto template.",
+        "One script generates all four reports with the figures and charts for each season."
+      ],
+      "outcome": "Average daily rentals in summer were more than twice the winter figure. A shared template keeps the calculation consistent across reports.",
+      "tech": "R · Quarto · renv",
+      "preview": "How one parameter controls four reports.",
+      "scope": "Seasons follow the definitions in the UCI Bike Sharing Dataset. The comparison uses rentals per day.",
+      "context": "Bike sharing · Individual project",
+      "skills": [
+        "Report automation",
+        "R functions",
+        "Parameterisation",
+        "Reproducibility"
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "repo": "https://github.com/Haris-1-1/EDA",
+    "source": "https://github.com/Haris-1-1/EDA/blob/main/Projekt/Mini-Challenge_EDA_Haris_Salii%20final.ipynb",
+    "de": {
+      "tag": "Datenqualität",
+      "title": "101 von 100 Punkten?",
+      "copy": "Ein automatischer Report zeigte 101 als höchsten Prüfungswert an. Beim Prüfen der 6’607 Zeilen fiel mir auf, dass dieser Wert ausserhalb der angenommenen Skala lag.",
+      "note": "Nach der Bereinigung blieben 6’377 Datensätze für fünf Analysen zu Lernzeit, Anwesenheit und Prüfungsergebnissen.",
+      "question": "Was übersieht ein automatischer Report, wenn ihm die Regeln für einen gültigen Wert fehlen?",
+      "contribution": "Ich prüfte die Kennzahlen des Profilberichts gegen die fachlichen Annahmen und dokumentierte, welche Zeilen ich für die Auswertung ausschloss.",
+      "facts": [
+        "6’607 Ausgangszeilen",
+        "6’377 bereinigte Datensätze",
+        "5 eigene Analysen"
+      ],
+      "approach": [
+        "Ich prüfte die Verteilungen und suchte nach Lücken, Duplikaten und ungewöhnlichen Werten.",
+        "Ich schloss 229 unvollständige Zeilen sowie den Prüfungswert 101 aus und sortierte die ordinalen Kategorien.",
+        "Mit Streudiagrammen, Boxplots und einer Korrelationsmatrix untersuchte ich die Zusammenhänge genauer."
+      ],
+      "outcome": "Anwesenheit und Lernzeit zeigten die stärksten linearen Zusammenhänge mit der Punktzahl. Der Wert 101 verdeutlicht, warum ich zusätzlich zum automatischen Profil fachliche Grenzwerte prüfe.",
+      "tech": "Python · pandas · ydata-profiling · Seaborn",
+      "preview": "Wie aus 6’607 Zeilen eine geprüfte Grundlage für fünf Analysen wurde.",
+      "scope": "Synthetische Daten zu Schulleistungen. Als Obergrenze nahm ich 100 Punkte an.",
+      "context": "Explorative Datenanalyse · Eigenes Projekt",
+      "skills": [
+        "Datenbereinigung",
+        "Explorative Analyse",
+        "Kritische Tool-Nutzung",
+        "Statistische Kommunikation"
+      ]
+    },
+    "en": {
+      "tag": "Data quality",
+      "title": "101 points out of 100?",
+      "copy": "An automated report listed 101 as the highest exam score. While reviewing 6,607 records, I noticed that this value fell outside the assumed grading scale.",
+      "note": "After cleaning, 6,377 records remained for five analyses of study time, attendance and exam results.",
+      "question": "What might an automated report overlook when it has no rules for valid scores?",
+      "contribution": "I checked the profiling results against the assumptions behind the data and documented the reasons for excluding records.",
+      "facts": [
+        "6,607 original rows",
+        "6,377 records after cleaning",
+        "5 targeted analyses"
+      ],
+      "approach": [
+        "I reviewed distributions and checked for missing values, duplicates and unusual scores.",
+        "I excluded 229 incomplete rows and the score of 101, then put the ordinal categories in a meaningful order.",
+        "I used scatter plots, box plots and a correlation matrix to explore the relationships."
+      ],
+      "outcome": "Attendance and study time had the strongest linear associations with scores. The value of 101 illustrates why I check domain rules alongside automated profiling.",
+      "tech": "Python · pandas · ydata-profiling · Seaborn",
+      "preview": "How I turned 6,607 rows into a checked dataset for five analyses.",
+      "scope": "Synthetic student performance data. I assumed a maximum exam score of 100.",
+      "context": "Exploratory data analysis · Individual project",
+      "skills": [
+        "Data cleaning",
+        "Exploratory analysis",
+        "Critical use of tools",
+        "Statistical communication"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "repo": "https://github.com/Haris-1-1/gbsv",
+    "source": "https://github.com/Haris-1-1/gbsv/blob/main/gbsv_mc1/notebooks/01_sampling_theorem.ipynb",
+    "de": {
+      "tag": "Signalverarbeitung",
+      "title": "Was verpasst ein Solarsensor in 30 Minuten?",
+      "copy": "Mit Strahlungsdaten von MeteoSchweiz aus Bern/Zollikofen simulierte ich Messungen im Abstand von 10, 15 und 30 Minuten.",
+      "note": "Bei 30 Minuten war der Rekonstruktionsfehler im Modell fast siebenmal so gross wie bei 15 Minuten.",
+      "question": "Wie viel vom Verlauf der Sonneneinstrahlung lässt sich aus wenigen Messpunkten wiederherstellen?",
+      "contribution": "Ich entwickelte ein Referenzsignal aus Messdaten und verglich die rekonstruierten Kurven bei drei Abtastintervallen.",
+      "facts": [
+        "Messstation Bern/Zollikofen",
+        "10, 15 und 30 Minuten",
+        "Fast siebenfacher Fehler bei 30 statt 15 Minuten"
+      ],
+      "approach": [
+        "Ich nutzte die Messreihe als Grundlage für ein kontrolliertes Referenzsignal.",
+        "Ich rekonstruierte den Verlauf aus unterschiedlich vielen Messpunkten und berechnete den Fehler für jedes Intervall.",
+        "In weiteren Versuchen verglich ich wiederkehrende Muster und testete, wie Glättung und Rauschen die Rekonstruktion verändern."
+      ],
+      "outcome": "Bei 15 Minuten betrug der Fehler 20,76 W/m², bei 30 Minuten 144,75 W/m². So lässt sich beziffern, wie stark die zeitliche Auflösung das rekonstruierte Signal in diesem Versuch beeinflusste.",
+      "tech": "Python · NumPy · pandas · Matplotlib",
+      "preview": "Was beim Wechsel von 15 auf 30 Minuten verloren geht.",
+      "scope": "Die Werte gelten für das modellierte Referenzsignal und hängen vom Zeitpunkt der Messungen ab.",
+      "context": "MeteoSchweiz · Eigenes Projekt",
+      "skills": [
+        "Signalverarbeitung",
+        "Numerische Implementierung",
+        "Robustheitsprüfung",
+        "Fachliche Interpretation"
+      ]
+    },
+    "en": {
+      "tag": "Signal processing",
+      "title": "What can a solar sensor miss in 30 minutes?",
+      "copy": "Using solar radiation data from the MeteoSwiss station in Bern/Zollikofen, I simulated readings taken every 10, 15 and 30 minutes.",
+      "note": "In the model, reconstruction error was almost seven times as high at 30-minute intervals as at 15-minute intervals.",
+      "question": "How much of a solar radiation curve can we recover from a smaller set of readings?",
+      "contribution": "I derived a reference signal from measured data and compared the reconstructed curves at three sampling intervals.",
+      "facts": [
+        "Bern/Zollikofen weather station",
+        "10, 15 and 30 minutes",
+        "6.97-fold increase in model error"
+      ],
+      "approach": [
+        "I used the measurements to build a controlled reference signal.",
+        "I reconstructed the curve from different sets of samples and calculated the error for each interval.",
+        "In further experiments I looked for recurring patterns and tested how smoothing and noise affect reconstruction."
+      ],
+      "outcome": "The error rose from 20.76 W/m² at 15 minutes to 144.75 W/m² at 30 minutes. The comparison quantifies how much detail the longer interval cost in this experiment.",
+      "tech": "Python · NumPy · pandas · Matplotlib",
+      "preview": "What changes when readings are taken half as often?",
+      "scope": "Root mean square error (RMSE) for a modelled signal. Results depend on the reference signal and sampling times.",
+      "context": "MeteoSwiss · Individual project",
+      "skills": [
+        "Signal processing",
+        "Numerical implementation",
+        "Robustness testing",
+        "Domain interpretation"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "repo": "https://github.com/Haris-1-1/Hotelreservierungssystem",
+    "source": "https://github.com/Haris-1-1/Hotelreservierungssystem/blob/main/database/hotel_reservation_samp_scriptle.sql",
+    "de": {
+      "tag": "Datenbanken",
+      "title": "Von der Hotelbuchung bis zur Rechnung",
+      "copy": "Als Scrum Master arbeitete ich am Datenmodell für ein Hotelreservierungssystem mit. Unser Prototyp verbindet zehn SQL-Tabellen mit einer Python-Anwendung.",
+      "note": "Über eine Buchung lässt sich nachvollziehen, wer welches Zimmer für welchen Zeitraum reserviert hat und welche Rechnung dazugehört.",
+      "question": "Wie lassen sich Zimmerausstattung, Buchungen und Rechnungen verknüpfen, ohne dieselben Angaben mehrfach zu pflegen?",
+      "contribution": "Ich wirkte an der Datenmodellierung mit und übernahm im Team die Rolle des Scrum Masters.",
+      "facts": [
+        "10 verknüpfte Tabellen",
+        "Relationales Datenmodell",
+        "Python-Zugriff auf SQLite"
+      ],
+      "approach": [
+        "Wir bildeten den Reservierungsprozess in einem Entity-Relationship-Modell ab.",
+        "Wir trennten Zimmer, Zimmertypen und Ausstattung und verknüpften sie über Schlüssel.",
+        "Wir setzten das Schema in SQLite um und trennten Datenzugriff und Anwendungslogik in Python."
+      ],
+      "outcome": "Eine eigene Zuordnungstabelle verbindet Zimmer und Ausstattungsmerkmale. So kann ein Zimmer mehrere Merkmale haben und dasselbe Merkmal in vielen Zimmern vorkommen, ohne dass der Name jedes Mal neu gespeichert wird.",
+      "tech": "SQL · SQLite · Python · UML",
+      "preview": "Wie eine Tabelle die Ausstattung vieler Zimmer verwaltet.",
+      "scope": "Prototyp für die Verwaltung von Hotelreservierungen.",
+      "context": "Hotelreservierungen · Scrum Master",
+      "skills": [
+        "Datenmodellierung",
+        "Relationale Beziehungen",
+        "SQL",
+        "Strukturierte Teamarbeit"
+      ]
+    },
+    "en": {
+      "tag": "Databases",
+      "title": "From hotel booking to invoice",
+      "copy": "As our team’s Scrum Master, I helped model the relationships between guests, rooms and invoices. Our prototype connects ten SQL tables to a Python application.",
+      "note": "Each booking links a guest, room and stay dates to the corresponding invoice.",
+      "question": "How can a hotel link room amenities, bookings and invoices without maintaining duplicate information?",
+      "contribution": "I contributed to the data model and served as Scrum Master for the team.",
+      "facts": [
+        "10 linked tables",
+        "Relational data model",
+        "Python access to SQLite"
+      ],
+      "approach": [
+        "We mapped the reservation process in an entity relationship diagram.",
+        "We separated rooms, room types and amenities and linked them using keys.",
+        "We implemented the schema in SQLite and separated database access from application logic in Python."
+      ],
+      "outcome": "A junction table links rooms and amenities. Each room can have several amenities, and the same amenity can appear in many rooms while its name is stored only once.",
+      "tech": "SQL · SQLite · Python · UML",
+      "preview": "How one table handles amenities across many rooms.",
+      "scope": "Hotel reservation management prototype.",
+      "context": "Hotel reservations · Scrum Master",
+      "skills": [
+        "Data modelling",
+        "Relational design",
+        "SQL",
+        "Structured teamwork"
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "repo": "https://github.com/Haris-1-1/GDV",
+    "source": "https://github.com/Haris-1-1/GDV/blob/main/README_GDV%20(1).md",
+    "de": {
+      "tag": "Datenvisualisierung",
+      "title": "Wenn Balken Unterschiede übertreiben",
+      "copy": "Ich liess vier Personen laut erklären, wie sie drei Diagramme zu Schulleistungen lesen. Ihre Rückmeldungen zeigten mir, wo die Darstellung in die Irre führen konnte.",
+      "note": "Ich setzte die Balkenachse auf null und machte überlagerte Messpunkte durch Transparenz sichtbar.",
+      "question": "Können Leserinnen und Leser den Unterschied zwischen zwei Gruppen richtig einschätzen?",
+      "contribution": "Ich gestaltete drei Diagramme zu Lernverhalten, familiärem Umfeld und Motivation. Für den Nutzertest stellte ich konkrete Leseaufgaben und protokollierte, wie die Teilnehmenden sie lösten.",
+      "facts": [
+        "3 Diagramme",
+        "4 Testpersonen",
+        "6 Versionen im Vergleich"
+      ],
+      "approach": [
+        "Ich erstellte je eine Grafik pro Fragestellung.",
+        "Vier Personen beschrieben beim Lesen, was ihnen auffiel und wie sie die Werte verglichen.",
+        "Ich überarbeitete alle drei Grafiken und stellte jede der ursprünglichen Fassung gegenüber."
+      ],
+      "outcome": "Eine abgeschnittene Balkenachse liess kleine Abstände gross wirken. Mit einer gemeinsamen Nulllinie zeigen die Balken wieder die Grössenverhältnisse. Im Streudiagramm machen transparente Punkte und eine Trendlinie die Verteilung leichter lesbar.",
+      "tech": "Python · Matplotlib · Seaborn · Think-Aloud",
+      "preview": "Was vier Personen in denselben Grafiken unterschiedlich lasen.",
+      "scope": "Für den Vergleich verwendete ich synthetische Leistungsdaten.",
+      "context": "Diagramme im Nutzertest · Eigenes Projekt",
+      "skills": [
+        "Datenkommunikation",
+        "Visualisierungsdesign",
+        "Nutzertests",
+        "Iterative Verbesserung"
+      ]
+    },
+    "en": {
+      "tag": "Data visualisation",
+      "title": "When bars exaggerate the difference",
+      "copy": "I asked four people to think aloud while reading three charts about exam results. Their feedback revealed where the design could mislead readers.",
+      "note": "I reset the bar chart baseline to zero and made overlapping points visible through transparency.",
+      "question": "Can readers accurately judge the size of a difference between groups?",
+      "contribution": "I designed three charts on study habits, family circumstances and motivation. I gave participants specific reading tasks and recorded how they approached them.",
+      "facts": [
+        "3 charts",
+        "4 test participants",
+        "6 versions to compare"
+      ],
+      "approach": [
+        "I created one chart for each question.",
+        "Four people described what they noticed and how they compared values.",
+        "I revised all three charts and paired each one with its original version."
+      ],
+      "outcome": "A truncated axis made small differences look large. Starting the bars at zero restored their proportions. In the scatter plot, transparent points and a trend line made the distribution easier to read.",
+      "tech": "Python · Matplotlib · Seaborn · Think-aloud",
+      "preview": "What four people saw differently in the same charts.",
+      "scope": "The comparison uses synthetic student performance data.",
+      "context": "Chart usability testing · Individual project",
+      "skills": [
+        "Data communication",
+        "Visualization design",
+        "User evaluation",
+        "Iterative improvement"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "repo": "https://github.com/Haris-1-1/Reinforcement-Learning-Trading-Bot-RLTrader-",
+    "source": "https://github.com/Haris-1-1/Reinforcement-Learning-Trading-Bot-RLTrader-/blob/main/docs/PHASE3_FINAL_SYSTEM.md",
+    "de": {
+      "tag": "Reinforcement Learning",
+      "title": "Kaufen, halten oder verkaufen?",
+      "copy": "Ich entwickelte im Team einen Agenten für simulierte Handelsentscheidungen. An historischen Bitcoin-Kursen verglichen wir drei Lernverfahren.",
+      "note": "Bei jedem simulierten Handel berücksichtigten wir Gebühren und mögliche Abweichungen vom erwarteten Preis.",
+      "question": "Wie lässt sich prüfen, ob ein lernender Agent auch mit Handelskosten und unbekannten Kursverläufen zurechtkommt?",
+      "contribution": "Ich wirkte an der Entwicklung eines Entscheidungsagenten mit. Im Team verglichen wir Q-Learning, DQN und PPO und entwickelten den DQN-Ansatz weiter.",
+      "facts": [
+        "3 Lernverfahren",
+        "42 Merkmale für das finale Modell",
+        "Historischer Test mit Handelskosten"
+      ],
+      "approach": [
+        "Wir modellierten die verfügbaren Aktionen und schlossen unzulässige Entscheidungen aus.",
+        "Der Agent erhielt Marktdaten und technische Indikatoren aus vergangenen Zeitfenstern.",
+        "Wir prüften das Modell an zurückgehaltenen Kursdaten und verglichen es unter anderem mit einer einfachen Haltestrategie."
+      ],
+      "outcome": "Der historische Test zeigt für jede Strategie, wie sich Entscheidungen nach Abzug der Handelskosten auswirken. Dadurch lässt sich der Agent unter denselben Bedingungen wie die Vergleichsstrategien beurteilen.",
+      "tech": "Python · Dueling Double DQN · Backtesting",
+      "preview": "Warum auch eine kleine Gebühr den Vergleich verändern kann.",
+      "scope": "Die Ergebnisse beziehen sich ausschliesslich auf historische Simulationen.",
+      "context": "Historische Handelssimulation · Teamprojekt",
+      "skills": [
+        "Experimentdesign",
+        "Reinforcement Learning",
+        "Baseline-Vergleiche",
+        "Modellbewertung"
+      ]
+    },
+    "en": {
+      "tag": "Reinforcement learning",
+      "title": "Buy, hold or sell?",
+      "copy": "I helped develop an agent for simulated trading decisions. We compared three learning algorithms using historical Bitcoin prices.",
+      "note": "Each simulated trade accounted for fees and the difference between the expected and executed price.",
+      "question": "How does a learning agent handle transaction costs and price movements it has never seen?",
+      "contribution": "I contributed to the decision agent. Our team compared Q-learning, DQN and PPO before refining the DQN approach.",
+      "facts": [
+        "3 learning algorithms",
+        "42 features in the final model",
+        "Historical test with trading costs"
+      ],
+      "approach": [
+        "We defined the available actions and ruled out invalid decisions.",
+        "The agent received historical market data and technical indicators from previous time windows.",
+        "We evaluated the agent on held-out data against benchmarks including buy and hold."
+      ],
+      "outcome": "The backtest shows how each strategy’s decisions played out after costs. It makes the agent and the benchmark strategies comparable under the same conditions.",
+      "tech": "Python · Dueling Double DQN · Backtesting",
+      "preview": "Why even a small fee can change the comparison.",
+      "scope": "Historical simulation. The results do not represent actual trading returns or a forecast.",
+      "context": "Historical trading simulation · Team project",
+      "skills": [
+        "Experiment design",
+        "Reinforcement learning",
+        "Baseline comparison",
+        "Model evaluation"
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "de": {
+      "tag": "Agentic AI",
+      "title": "Kann eine KI ihren Python-Code korrigieren?",
+      "copy": "In einem Dreierteam planen wir einen KI-Assistenten für die erste Datenanalyse. Er soll Python-Code ausführen, Fehlermeldungen auswerten und den nächsten Versuch anpassen.",
+      "note": "Fehlt etwa eine Spalte, soll der Assistent die tatsächlichen Spaltennamen prüfen und seine Abfrage korrigieren.",
+      "question": "Wie kann ein Analyseassistent auf einen Fehler reagieren, bevor er ein Ergebnis präsentiert?",
+      "contribution": "Wir entwerfen zu dritt einen Ablauf, in dem ein Sprachmodell die Aufgabe zerlegt und die Ausführung des Codes überprüft. Die Rückmeldung aus Python bestimmt den nächsten Schritt.",
+      "facts": [
+        "Team aus 3 Personen",
+        "Python als Analysewerkzeug",
+        "Konzept für Fehlerkorrektur"
+      ],
+      "approach": [
+        "Zuerst soll der Assistent die Spalten und Datentypen einer Tabelle prüfen.",
+        "Danach soll er Python-Code für eine Auswertung schreiben und in einer kontrollierten Umgebung ausführen.",
+        "Bei einem Fehler soll er die Meldung auswerten, den Code überarbeiten und den Versuch wiederholen."
+      ],
+      "outcome": "Unser Ziel ist ein nachvollziehbarer Ablauf von der Frage bis zur geprüften Auswertung. An einer Tabelle mit fehlerhaften Spaltennamen lässt sich später testen, ob der Assistent aus einer Fehlermeldung die richtige Korrektur ableitet.",
+      "tech": "Python · pandas · Sprachmodelle",
+      "preview": "Wie eine Fehlermeldung den nächsten Analyseschritt steuern soll.",
+      "scope": "Das Konzept ist auf die erste Untersuchung unbekannter Tabellen ausgelegt.",
+      "context": "Agentic AI · Konzept im Dreierteam",
+      "skills": [
+        "Ablaufplanung",
+        "Werkzeugnutzung",
+        "Fehleranalyse"
+      ]
+    },
+    "en": {
+      "tag": "Agentic AI",
+      "title": "Can AI fix its own Python code?",
+      "copy": "In a team of three, I’m planning an assistant for initial data exploration. It should run Python, read error messages and adjust the next attempt.",
+      "note": "One example is a misspelled column name. The assistant should check the available columns and correct its query.",
+      "question": "How should an analysis assistant respond to an error before presenting a result?",
+      "contribution": "We are designing a workflow in which a language model breaks down the task and checks the result of each code execution. Python’s feedback guides the next step.",
+      "facts": [
+        "3-person team",
+        "Python as an analysis tool",
+        "Error recovery concept"
+      ],
+      "approach": [
+        "First, the assistant should inspect column names and data types.",
+        "It should then write Python for the analysis and run it in a controlled environment.",
+        "If the code fails, it should interpret the error, revise the code and try again."
+      ],
+      "outcome": "The goal is a traceable path from a question to a checked result. A table with mismatched column names offers a concrete test of whether the assistant can turn an error message into the right correction.",
+      "tech": "Python · pandas · Language models",
+      "preview": "How an error message can guide the next analysis step.",
+      "scope": "Proposed use case for exploratory data analysis.",
+      "context": "Agentic AI · Team concept",
+      "skills": [
+        "Workflow design",
+        "Tool use",
+        "Error analysis"
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "de": {
+      "tag": "Algorithmen",
+      "title": "Welche Aufgabe kommt zuerst?",
+      "copy": "Ich habe in Python eine Prioritätswarteschlange entwickelt. Eine dringende Aufgabe rückt nach vorn, auch wenn sie zuletzt eingetroffen ist.",
+      "note": "Auch nach einem Neustart kann das Programm mit der gespeicherten Reihenfolge der Aufgaben weiterarbeiten.",
+      "question": "Wie findet man schnell die dringendste Aufgabe, wenn ständig neue Einträge dazukommen?",
+      "contribution": "Ich implementierte eine Priority Queue als Min-Heap und schrieb Tests für die Reihenfolge und das Wiederherstellen des Zustands.",
+      "facts": [
+        "Min-Heap in Python",
+        "Direkter Zugriff auf das Minimum",
+        "Speichern und Laden"
+      ],
+      "approach": [
+        "Ich ordnete die Elemente so an, dass die kleinste Prioritätszahl immer an der Spitze steht.",
+        "Nach dem Einfügen oder Entfernen stellte ich die Heap-Eigenschaft wieder her.",
+        "Ich ergänzte eine Speicherfunktion und prüfte die Reihenfolge nach dem Laden."
+      ],
+      "outcome": "Die nächste Aufgabe steht an der Spitze des Heaps. So muss das Programm bei einer neuen Aufgabe nur den betroffenen Pfad im Baum anpassen und erspart sich eine vollständige Neusortierung.",
+      "tech": "Python · Min-Heap · Tests",
+      "preview": "Warum das nächste Element feststeht, obwohl die Liste nur teilweise sortiert ist.",
+      "scope": "Ein Baustein für Anwendungen wie Wegsuche oder Aufgabenplanung.",
+      "context": "Datenstrukturen · Eigenes Projekt",
+      "skills": [
+        "Python",
+        "Datenstrukturen",
+        "Testen",
+        "Persistenz"
+      ]
+    },
+    "en": {
+      "tag": "Algorithms",
+      "title": "Which task goes first?",
+      "copy": "I built a Python queue that processes tasks in order of priority. An urgent task can move to the front even if it arrived last.",
+      "note": "The queue can be saved and restored after a restart with its priorities intact.",
+      "question": "How do you find the most urgent task quickly when new tasks keep arriving?",
+      "contribution": "I implemented a priority queue as a min-heap and wrote tests for ordering and state restoration.",
+      "facts": [
+        "Python min-heap",
+        "Direct access to the minimum",
+        "Save and restore"
+      ],
+      "approach": [
+        "I arranged the entries so that the smallest priority number stays at the root.",
+        "I restored the heap property after inserting or removing an item.",
+        "I added a save function and checked the order after loading the queue."
+      ],
+      "outcome": "The next task is always at the root. Adding a task only requires adjusting one path through the tree, so the program avoids sorting the entire queue again.",
+      "tech": "Python · Min-heap · Testing",
+      "preview": "How a partially ordered queue always knows what comes next.",
+      "scope": "A building block for applications such as pathfinding and task scheduling.",
+      "context": "Data structures · Individual project",
+      "skills": [
+        "Python",
+        "Data structures",
+        "Testing",
+        "Persistence"
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "repo": "https://github.com/Haris-1-1/Githubpages-KI-im-studienalltag",
+    "source": "https://github.com/Haris-1-1/Githubpages-KI-im-studienalltag/blob/main/index.html",
+    "de": {
+      "tag": "Informationsdesign",
+      "title": "Welches KI-Tool passt zur Aufgabe?",
+      "copy": "Ich entwickelte einen Webguide, der ChatGPT, Claude, Gemini und Perplexity nach sechs Kriterien vergleicht.",
+      "note": "Am Beispiel einer Seminararbeit zeige ich, wie ich die Werkzeuge für Recherche, Quellenprüfung und Schreiben kombiniere.",
+      "question": "Wie lässt sich die Wahl zwischen vier KI-Werkzeugen anhand einer konkreten Aufgabe treffen?",
+      "contribution": "Ich übersetzte meine Erfahrungen mit vier Assistenten in einen visuellen Vergleich und entwickelte daraus eine Website.",
+      "facts": [
+        "4 KI-Werkzeuge",
+        "6 Vergleichskriterien",
+        "1 Beispiel für eine Seminararbeit"
+      ],
+      "approach": [
+        "Ich wählte typische Aufgaben aus meinem Studienalltag aus.",
+        "Ich verglich Programmieren, Recherche, Texte, Bilder, Quellen und kostenlose Nutzung in einer Tabelle.",
+        "Ich ergänzte die Übersicht um Anwendungsbeispiele, einen Arbeitsablauf und Quellen."
+      ],
+      "outcome": "Wer eine Seminararbeit schreibt, kann zuerst die Werkzeuge für die Recherche vergleichen und dann nachsehen, welche sich für das Schreiben und Prüfen von Quellen eignen.",
+      "tech": "HTML · CSS · JavaScript",
+      "preview": "Vom direkten Vergleich zur Anwendung im Alltag.",
+      "scope": "Meine Einschätzung beruht auf eigener Nutzung im Studium.",
+      "context": "Interaktiver Webguide · Eigenes Projekt",
+      "skills": [
+        "Informationsstruktur",
+        "KI-Kompetenz vermitteln",
+        "Visuelle Kommunikation",
+        "Zielgruppenorientierung"
+      ]
+    },
+    "en": {
+      "tag": "Information design",
+      "title": "Which AI tool fits the task?",
+      "copy": "I built a web guide comparing ChatGPT, Claude, Gemini and Perplexity across six criteria.",
+      "note": "Using a term paper as an example, I show how I combine tools for research, source checking and writing.",
+      "question": "How can someone choose between four AI tools for a specific task?",
+      "contribution": "I turned my experience with four assistants into a visual comparison and built a website around it.",
+      "facts": [
+        "4 AI tools",
+        "6 comparison criteria",
+        "1 term paper workflow"
+      ],
+      "approach": [
+        "I selected tasks from my everyday work as a student.",
+        "I compared coding, research, writing, images, sourcing and free access in one table.",
+        "I added use cases, a sample workflow and sources."
+      ],
+      "outcome": "Someone writing a paper can compare research tools first, then decide which to use for drafting and checking sources.",
+      "tech": "HTML · CSS · JavaScript",
+      "preview": "From a side-by-side comparison to a practical workflow.",
+      "scope": "The assessments reflect my own experience using the tools as a student.",
+      "context": "Interactive web guide · Individual project",
+      "skills": [
+        "Information structure",
+        "AI literacy",
+        "Visual communication",
+        "Audience awareness"
+      ]
+    }
+  }
+];
+const projectLabels = {
+  "de": {
+    "projectsTitle": "Ausgewählte Projekte.",
+    "projectsCopy": "Wie unterscheiden sich Knieverletzungen je nach Alter? Wie viel Strom braucht Basel in der nächsten Viertelstunde? Hier zeige ich, wie ich solche Fragen mit Daten untersuche.",
+    "teamProject": "Teamprojekt",
+    "individualWork": "Eigenes Projekt",
+    "conceptProject": "Konzept im Team",
+    "approachLabel": "Vorgehen",
+    "skillsLabel": "Kompetenzen",
+    "sourceLabel": "Zur Dokumentation ↗",
+    "factsLabel": "Auf einen Blick",
+    "planLabel": "Geplanter Ablauf",
+    "planOutcome": "Ziel des Konzepts"
+  },
+  "en": {
+    "projectsTitle": "Selected projects.",
+    "projectsCopy": "How do knee injuries vary by age? How much electricity will Basel need in the next 15 minutes? These projects show how I use data to explore questions like these.",
+    "teamProject": "Team project",
+    "individualWork": "Individual project",
+    "conceptProject": "Team concept",
+    "approachLabel": "Approach",
+    "skillsLabel": "Skills",
+    "sourceLabel": "View documentation ↗",
+    "factsLabel": "At a glance",
+    "planLabel": "Planned workflow",
+    "planOutcome": "Design goal"
+  }
+};
 
 Object.assign(translations.de, {
   heroRole:'Data Scientist',
@@ -470,8 +1363,6 @@ Object.assign(translations.de, {
   detailLabel:'Projekteinblick', close:'Projekt schliessen', skip:'Zum Inhalt springen',
   mainNav:'Hauptnavigation', previous:'Vorheriges Projekt', next:'Nächstes Projekt', choose:'Projekt auswählen', selected:'Ausgewählte Projekte', langLabel:'Sprache',
   portraitAlt:'Pixelporträt von Haris Salii', schematic:'Schematische Darstellung',
-  p1Copy:'Ich arbeitete an einem Prognosesystem mit, das Strom-, Wetter- und Kalenderdaten für die Vorhersage des Energiebedarfs nutzt.',
-  p2Copy:'Ich arbeitete an einem Agenten mit, der aus historischen Marktdaten lernt und Handelsentscheidungen unter Berücksichtigung von Kosten und Risiken untersucht.'
 });
 Object.assign(translations.en, {
   heroRole:'Data Scientist',
@@ -499,55 +1390,21 @@ Object.assign(translations.en, {
   detailLabel:'Project insight', close:'Close project', skip:'Skip to content',
   mainNav:'Main navigation', previous:'Previous project', next:'Next project', choose:'Choose project', selected:'Selected projects', langLabel:'Language',
   portraitAlt:'Pixel-art portrait of Haris Salii', schematic:'Schematic illustration',
-  p1Copy:'I contributed to a forecasting system that uses electricity, weather and calendar data to predict energy demand.',
-  p2Copy:'I contributed to an agent that learns from historical market data and explores trading decisions while considering costs and risks.'
 });
 
-const projectDetails = {
-  de: [
-    ['Wie lässt sich der Energiebedarf aus Verbrauch, Wetter und Kalenderdaten abschätzen?','Ein Prognosesystem als Grundlage für die Planung der Energieversorgung und das Erkennen ungewöhnlicher Verbrauchsmuster.','Python · LightGBM · Zeitreihen · Feature Engineering'],
-    ['Wie lassen sich Handelsentscheidungen mit historischen Marktdaten untersuchen und Kosten sowie Unsicherheit berücksichtigen?','Ein lernender Entscheidungsagent zur Untersuchung von Handelsstrategien unter Berücksichtigung von Kosten, Preisveränderungen und Risiken.','Python · Deep Q-Network · Reinforcement Learning'],
-    ['Wie können Produktfragen, Modellauswahl und nächste Schritte in einem Kundenservice-Assistenten zusammengeführt werden?','Ein Assistent, der Produktberatung, Empfehlungen sowie Buchungen und Übergaben unterstützt.','Voiceflow · Gesprächsdesign'],
-    ['Wie lassen sich Hotels, Zimmer, Gäste, Buchungen und Rechnungen konsistent in einer Datenbank abbilden?','Ein strukturiertes SQL-System als wartbare Datengrundlage für Reservierungsprozesse.','SQL · Entity-Relationship-Modellierung · Normalisierung'],
-    ['Wann bildet eine digitale Abtastung ein Signal ausreichend ab, und wann gehen Informationen verloren?','Ein Vergleich verschiedener Abtastraten, der Informationsverluste sichtbar macht, relevant für Sensorik und Audiosysteme.','Abtasttheorem · Signalvergleich'],
-    ['Wie lässt sich eine Prioritätswarteschlange mit automatischer Ordnung und dauerhaft speicherbarem Zustand umsetzen?','Eine selbst implementierte und getestete Priority Queue mit Speicher- und Ladefunktion. Sie kann als Baustein für Wegsuche und Aufgabenplanung dienen.','Python · Min-Heap · Pickle · Tests'],
-    ['Lassen sich drei Schweizer Datensätze zuverlässig verbinden, um Fahrzeugtypen und Siedlungsdichte zu untersuchen?','Exploration und Qualitätsprüfung der Datengrundlage für spätere Gemeindevergleiche. Hier steht die Vorarbeit im Vordergrund.','Python · Pandas · Jupyter · OpenPyXL'],
-    ['Wie lassen sich Lerngewohnheiten, soziale Faktoren und Motivation in einem Lerndatensatz verständlich darstellen?','Drei Visualisierungen, die nach Rückmeldungen von vier Testpersonen überarbeitet wurden.','Datenvisualisierung · Think-Aloud-Evaluation']
-  ],
-  en: [
-    ['How can electricity demand be estimated using consumption, weather and calendar data?','A forecasting system that provides a basis for energy planning and identifying unusual consumption patterns.','Python · LightGBM · Time series · Feature engineering'],
-    ['How can historical market data be used to explore trading decisions while accounting for costs and uncertainty?','A learning agent for exploring trading strategies while considering costs, changing prices and risks.','Python · Deep Q-Network · Reinforcement learning'],
-    ['How can product questions, model selection and next steps be brought together in a customer-service assistant?','An assistant supporting product advice, recommendations, bookings and handovers.','Voiceflow · Conversation design'],
-    ['How can hotels, rooms, guests, bookings and invoices be represented consistently in a database?','A structured SQL system providing a maintainable data foundation for reservation processes.','SQL · Entity relationship modelling · Normalisation'],
-    ['When does digital sampling adequately represent a signal, and when is information lost?','A comparison of sampling rates that illustrates information loss, with relevance to sensors and audio systems.','Sampling theorem · Signal comparison'],
-    ['How can a priority queue be implemented with automatic ordering and a state that can be saved?','An implemented and tested priority queue with save and load functionality, suitable as a building block for pathfinding and scheduling.','Python · Min-heap · Pickle · Testing'],
-    ['Can three Swiss datasets be combined reliably to explore vehicle types and population density?','Exploration and quality checks that provide a foundation for later municipality comparisons. This project focuses on the groundwork.','Python · Pandas · Jupyter · OpenPyXL'],
-    ['How can study habits, social factors and motivation in a learning dataset be communicated clearly?','Three visualizations revised after feedback from four test participants.','Data visualization · Think-aloud evaluation']
-  ]
-};
+// Share each project's content between the card and the detail view.
+for (const lang of ['de', 'en']) {
+  const t = Object.assign(translations[lang], projectLabels[lang]);
+  for (const project of projectEvidence) {
+    const key = 'p' + project.id;
+    const copy = project[lang];
+    t[key + 'Chip1'] = copy.tag;
+    t[key + 'Title'] = copy.title;
+    t[key + 'Copy'] = copy.copy;
+    t[key + 'Note'] = copy.note;
+  }
+}
 
-Object.assign(translations.de,projectCopy.de);
-Object.assign(translations.en,projectCopy.en);
-projectDetails.de[3][1]='Ein Datenbankprototyp mit SQL-Schema, Diagrammen und einer Python-Zugriffsschicht.';
-projectDetails.en[3][1]='A database prototype with an SQL schema, diagrams and a Python data-access layer.';
-projectDetails.de[4]=['Wie beeinflussen Abtastung, Rauschen und Glättung die Information in realen Strahlungsdaten?','Drei ausgeführte Notebooks zu Abtastung, Korrelation sowie Faltung und Entfaltung.','Python · NumPy · Pandas · Matplotlib · Signalverarbeitung'];
-projectDetails.en[4]=['How do sampling, noise and smoothing affect the information in measured solar radiation?','Three executed notebooks on sampling, correlation, convolution and deconvolution.','Python · NumPy · Pandas · Matplotlib · Signal processing'];
-projectDetails.de[7][2]='Python · Pandas · Matplotlib · Seaborn · Think-Aloud';
-projectDetails.en[7][2]='Python · Pandas · Matplotlib · Seaborn · Think-aloud';
-projectDetails.de.push(
- ['Was übersieht ein automatischer Datenreport, und wie lassen sich seine Befunde sinnvoll ergänzen?','','Python · Pandas · ydata-profiling · Seaborn · Jupyter'],
- ['Wie lassen sich unterschiedliche KI-Werkzeuge für typische Aufgaben im Studium verständlich vergleichen?','','HTML · CSS · JavaScript · Informationsdesign'],
- ['Wie lässt sich eine interaktive Visualisierung konzipieren, mit der Nutzer komplexe Daten filtern und vergleichen können?','Bisher ist nur der offizielle Projektauftrag dokumentiert; Datensatz, Umsetzung und Nutzertests sind noch offen.','Technologieauswahl offen · mögliche Optionen: Plotly · Dash · Shiny · D3.js'],
- ['Wie lassen sich wiederkehrende Datenauswertungen als flexible Berichte automatisieren?','Projektidee in der Planungsphase; vorgesehen sind anpassbare Eingabewerte und reproduzierbare Berichte.','R · Quarto · Parametrisierte Berichte'],
- ['Wie kann ein KI-Assistent Daten untersuchen, Python-Code ausführen und Fehler selbst korrigieren?','Projektziel eines dreiköpfigen Teams; ein funktionsfähiger Prototyp ist bisher nicht dokumentiert.','Python · pandas · matplotlib · Open-Source-LLM · Agentic AI']
-);
-projectDetails.en.push(
- ['What can an automated data report miss, and how can its findings be meaningfully extended?','','Python · Pandas · ydata-profiling · Seaborn · Jupyter'],
- ['How can different AI tools be compared clearly for typical study tasks?','','HTML · CSS · JavaScript · Information design'],
- ['How can an interactive visualization be designed so users can filter and compare complex data?','Only the official project brief is documented so far; the dataset, implementation and user tests remain open.','Technology choice open · possible options: Plotly · Dash · Shiny · D3.js'],
- ['How can recurring data analyses be automated as flexible reports?','A project idea in the planning phase, with adjustable inputs and reproducible reports envisioned.','R · Quarto · Parameterised reports'],
- ['How can an AI assistant inspect data, run Python code and correct its own errors?','The goal of a three-person team project; a working prototype has not yet been documented.','Python · pandas · matplotlib · Open-source LLM · Agentic AI']
-);
 
 slides.forEach((slide,index) => {
   slide.dataset.projectIndex = index;
@@ -574,12 +1431,15 @@ document.body.append(dialog);
 const toolbar=document.createElement('div');toolbar.className='dialog-toolbar';
 toolbar.append($('.dialog-close',dialog));dialog.prepend(toolbar);
 function renderDetail(){
-  const source=slides[dialogIndex], details=projectDetails[language][dialogIndex], evidence=projectEvidence[dialogIndex], content=evidence[language];
+  const source=slides[dialogIndex], evidence=projectEvidence[dialogIndex], content=evidence[language];
   $('#detail-title',dialog).textContent=$('h3',source).textContent;
-  $('.detail-problem',dialog).textContent=details[0];
-  $('.detail-contribution',dialog).textContent=$('.project-copy>p',source).textContent;
+  $('.detail-problem',dialog).textContent=content.question;
+  $('.detail-contribution',dialog).textContent=content.contribution;
+  const t=translations[language];
+  $('.detail-approach',dialog).previousElementSibling.textContent=evidence.id===13?t.planLabel:t.approachLabel;
+  $('.detail-result',dialog).previousElementSibling.textContent=evidence.id===13?t.planOutcome:t.resultLabel;
   $('.detail-result',dialog).textContent=content.outcome;
-  $('.detail-tech',dialog).textContent=details[2];
+  $('.detail-tech',dialog).textContent=content.tech;
   $('.detail-group',dialog).textContent=content.context;
   $('.detail-scope',dialog).textContent=content.scope;
   for(const key of ['facts','approach','skills']){
@@ -589,6 +1449,7 @@ function renderDetail(){
   if(evidence.source)docLink.href=evidence.source;else docLink.removeAttribute('href');
   const sourceLink=$('.project-link',source), link=$('.detail-repo',dialog); link.hidden=!sourceLink;
   if(sourceLink) link.href=sourceLink.href; else link.removeAttribute('href');
+  $('.detail-links',dialog).hidden=!sourceLink&&!evidence.source;
   const art=$('.project-visual svg',source).cloneNode(true);
   // SVG definitions must remain unique when source and modal coexist.
   const ids=new Map(); $$('[id]',art).forEach(el=>{ids.set(el.id,el.id+'-detail');el.id+='-detail';});
@@ -657,7 +1518,7 @@ function scheduleCarousel(){
   const shell=$('.carousel-shell');
   const running=!autoPaused&&autoVisible&&!autoHover&&!autoTouch&&!document.hidden&&!dialog.open&&!shell.contains(document.activeElement);
   $('#projectCounter').setAttribute('aria-live',running?'off':'polite');
-  if(running)autoTimer=setTimeout(()=>{setProject(activeProject+1);},6000);
+  if(running)autoTimer=setTimeout(()=>{setProject(activeProject+1);},11000);
 }
 autoButton=document.createElement('button');autoButton.type='button';autoButton.className='carousel-button carousel-autoplay';
 $('.carousel-nav').append(autoButton);
@@ -691,6 +1552,7 @@ setProject(0);
 
 function translateGraphics(){
   const labels={
+    "KNEE  /  NEISS 2014":"KNIE  /  NEISS 2014","3,616":"3’616","cases":"Fälle","Sprain / strain":"Verstauchung / Zerrung","1,366":"1’366","Contusion / abrasion":"Prellung / Schürfung","Other diagnoses":"Übrige Diagnosen","1,330":"1’330","Hybrid share by population density":"Hybridanteil nach Einwohnerdichte","Median per 40 municipalities  ·  Zurich 2024":"Median je 40 Gemeinden  ·  Zürich 2024","7.2%":"7,2 %","Low":"Niedrig","8.7%":"8,7 %","Lower mid":"Eher niedrig","9.6%":"9,6 %","Upper mid":"Eher hoch","10.9%":"10,9 %","High":"Hoch","Daily bike rentals":"Veloausleihen pro Tag","Average by season  ·  2011–2012":"Tagesmittel je Saison  ·  2011–2012","2,604":"2’604","4,992":"4’992","Spring":"Frühling","5,644":"5’644","Summer":"Sommer","4,728":"4’728","Autumn":"Herbst","Data quality check":"Prüfung der Datenqualität","Exam score  /  assumed range 0–100":"Prüfungspunkte  /  angenommener Bereich 0–100","Outside the expected range":"Ausserhalb des Wertebereichs","6,607":"6’607","Original rows":"Ausgangszeilen","6,377":"6’377","After cleaning":"Nach Bereinigung",
     'EDA · QUALITY · INSIGHT':'EDA · QUALITÄT · ERKENNTNIS',
     'Historical data':'Verlauf','Forecast':'Prognose','Anomaly':'Anomalie','STATE':'ZUSTAND','ACTION':'AKTION','REWARD':'SIGNAL',
     'CUSTOMER QUESTION':'KUNDENFRAGE','RAG + FLOW':'RAG + FLOW','ANSWER':'ANTWORT','Advice':'Beratung','Booking':'Buchung','Handover':'Übergabe',
@@ -708,7 +1570,7 @@ function setLanguage(selected){
   $('.portrait').alt=t.portraitAlt;$('.skip-link').textContent=t.skip;
   document.title='Haris Salii | Data Scientist';
   $('meta[name="description"]').content=t.heroCopy;
-  slides.forEach((slide,i)=>{const title=$('h3',slide).textContent;slide.setAttribute('aria-label',`${i+1} / ${slides.length}: ${title}`);dots[i].setAttribute('aria-label',`${i+1}: ${title}`);$('.project-tech',slide).textContent=projectDetails[language][i][2];$('.project-hover-info p',slide).textContent=projectEvidence[i][language].preview;});
+  slides.forEach((slide,i)=>{const title=$('h3',slide).textContent;slide.setAttribute('aria-label',`${i+1} / ${slides.length}: ${title}`);dots[i].setAttribute('aria-label',`${i+1}: ${title}`);$('.project-tech',slide).textContent=projectEvidence[i][language].tech;$('.project-hover-info p',slide).textContent=projectEvidence[i][language].preview;});
   translateGraphics(); if(dialog.open)renderDetail();
   try{localStorage.setItem('portfolio-language',language);}catch{}
   scheduleJourney();
